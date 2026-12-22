@@ -1,0 +1,9079 @@
+{
+ "version": "v0-prior",
+ "createdAt": "2026-12-22T21:14:42.200Z",
+ "notes": "Author priors only (curated loadings, 9Axes intensity as difficulty). Not trained.",
+ "items": [
+  {
+   "id": "q001",
+   "text": "Oppression by corporations is more of a concern than oppression by governments.",
+   "a": [
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:0"
+  },
+  {
+   "id": "q002",
+   "text": "It is necessary for the government to intervene in the economy to protect consumers.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:1"
+  },
+  {
+   "id": "q003",
+   "text": "The freer the markets, the freer the people.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:2"
+  },
+  {
+   "id": "q004",
+   "text": "It is better to maintain a balanced budget than to ensure welfare for all citizens.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:3"
+  },
+  {
+   "id": "q005",
+   "text": "Publicly-funded research is more beneficial to the people than leaving it to the market.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:4"
+  },
+  {
+   "id": "q006",
+   "text": "From each according to his ability, to each according to his needs.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:6"
+  },
+  {
+   "id": "q007",
+   "text": "It would be best if social programs were abolished in favor of private charity.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:7"
+  },
+  {
+   "id": "q008",
+   "text": "Taxes should be increased on the rich to provide for the poor.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:8"
+  },
+  {
+   "id": "q009",
+   "text": "Inheritance is a legitimate form of wealth.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:9"
+  },
+  {
+   "id": "q010",
+   "text": "Basic utilities like roads and electricity should be publicly owned.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:10"
+  },
+  {
+   "id": "q011",
+   "text": "Government intervention is a threat to the economy.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:11"
+  },
+  {
+   "id": "q012",
+   "text": "Those with a greater ability to pay should receive better healthcare.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:12"
+  },
+  {
+   "id": "q013",
+   "text": "Quality education is a right of all people.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:13"
+  },
+  {
+   "id": "q014",
+   "text": "The means of production should belong to the workers who use them.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:14"
+  },
+  {
+   "id": "q015",
+   "text": "I support universal healthcare paid for by the government.",
+   "originalText": "I support single-payer, universal healthcare.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:61"
+  },
+  {
+   "id": "q016",
+   "text": "Freedom of business is the best practical way a society can prosper.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:0"
+  },
+  {
+   "id": "q017",
+   "text": "Charity is a better way of helping those in need than social welfare.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:1"
+  },
+  {
+   "id": "q018",
+   "text": "Wages are always fair, as employers know best what a worker's labour is worth.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:2"
+  },
+  {
+   "id": "q019",
+   "text": "It is \"human nature\" to be greedy.",
+   "a": [
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:3"
+  },
+  {
+   "id": "q020",
+   "text": "\"Exploitation\" is an outdated term, as the struggles of 19th-century capitalism don't exist anymore.",
+   "originalText": "\"Exploitation\" is an outdated term, as the struggles of 1800s capitalism don't exist anymore.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:4"
+  },
+  {
+   "id": "q021",
+   "text": "Communism is an ideal that can never work in practice.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:5"
+  },
+  {
+   "id": "q022",
+   "text": "Taxation of the wealthy is a bad idea, society would be better off without it.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:6"
+  },
+  {
+   "id": "q023",
+   "text": "The harder you work, the more you progress up the social ladder.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:7"
+  },
+  {
+   "id": "q024",
+   "text": "Organisations and corporations cannot be trusted and need to be regulated by the government.",
+   "a": [
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:8"
+  },
+  {
+   "id": "q025",
+   "text": "A government that provides for everyone is an inherently good idea.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:9"
+  },
+  {
+   "id": "q026",
+   "text": "The current welfare system should be expanded to further combat inequality.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:10"
+  },
+  {
+   "id": "q027",
+   "text": "Land should not be a commodity to be bought and sold.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:11"
+  },
+  {
+   "id": "q028",
+   "text": "All industry and the bank should be nationalised.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:12"
+  },
+  {
+   "id": "q029",
+   "text": "Class is the primary division of society.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:13"
+  },
+  {
+   "id": "q030",
+   "text": "Economic inequality is too high in the world.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:14"
+  },
+  {
+   "id": "q031",
+   "text": "Communism, if implemented correctly, would be a good form of economics.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.0.0"
+  },
+  {
+   "id": "q032",
+   "text": "Equality of outcome is important.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.0.2"
+  },
+  {
+   "id": "q033",
+   "text": "The wealthy have far more than they need.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.2.1"
+  },
+  {
+   "id": "q034",
+   "text": "Basic things needed to live, such as healthcare, are rights.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.2.2"
+  },
+  {
+   "id": "q035",
+   "text": "People born to wealthy families have unfair success even when they aren't skilled and don't work hard.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.3.2"
+  },
+  {
+   "id": "q036",
+   "text": "Economies without any capitalism will collapse.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.4.2"
+  },
+  {
+   "id": "q037",
+   "text": "Capitalism is better than any existing alternative.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.5.1"
+  },
+  {
+   "id": "q038",
+   "text": "Government owned industry is usually a bad idea.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.5.2"
+  },
+  {
+   "id": "q039",
+   "text": "People should have to work for anything they get.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.6.1"
+  },
+  {
+   "id": "q040",
+   "text": "The poor choose to be poor.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.6.2"
+  },
+  {
+   "id": "q041",
+   "text": "The government should not regulate the economy at all.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.7.0"
+  },
+  {
+   "id": "q042",
+   "text": "The government should not break up monopolies.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:5.7.1"
+  },
+  {
+   "id": "q043",
+   "text": "Redistributing wealth away from the wealthy through taxes is a viable way of defeating inequality.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:7"
+  },
+  {
+   "id": "q044",
+   "text": "The means of production, such as factories and farms, must be publicly owned.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:10"
+  },
+  {
+   "id": "q045",
+   "text": "Total economic and social equality is realistically possible to achieve.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:19"
+  },
+  {
+   "id": "q046",
+   "text": "In underdeveloped societies a centrally planned economy is the best way to make rapid progress.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:23"
+  },
+  {
+   "id": "q047",
+   "text": "The principles of workplace democracy and self-management are desirable.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:24"
+  },
+  {
+   "id": "q048",
+   "text": "Bureaucracy and inefficiency are always inherent in centrally planned economies.",
+   "a": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:27"
+  },
+  {
+   "id": "q049",
+   "text": "It is very important to maintain law and order.",
+   "a": [
+    0,
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:30"
+  },
+  {
+   "id": "q050",
+   "text": "The general populace makes poor decisions.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:31"
+  },
+  {
+   "id": "q051",
+   "text": "The sacrifice of some civil liberties is necessary to protect us from acts of terrorism.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:33"
+  },
+  {
+   "id": "q052",
+   "text": "Government surveillance is necessary in the modern world.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:34"
+  },
+  {
+   "id": "q053",
+   "text": "The very existence of the state is a threat to our liberty.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:35"
+  },
+  {
+   "id": "q054",
+   "text": "All authority should be questioned.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:37"
+  },
+  {
+   "id": "q055",
+   "text": "A hierarchical state is best.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:38"
+  },
+  {
+   "id": "q056",
+   "text": "It is important that the government follows the majority opinion, even if it is wrong.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:39"
+  },
+  {
+   "id": "q057",
+   "text": "The stronger the leadership, the better.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:40"
+  },
+  {
+   "id": "q058",
+   "text": "Drug use should be legalized or decriminalized.",
+   "a": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:54"
+  },
+  {
+   "id": "q059",
+   "text": "Gun ownership should be prohibited for those without a valid reason.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:60"
+  },
+  {
+   "id": "q060",
+   "text": "Prostitution should be illegal.",
+   "a": [
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:62"
+  },
+  {
+   "id": "q061",
+   "text": "Sometimes it is right that the government may spy on its citizens to combat extremists and terrorists.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:15"
+  },
+  {
+   "id": "q062",
+   "text": "Authority figures, if morally correct, are a good thing for society.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:16"
+  },
+  {
+   "id": "q063",
+   "text": "Strength is necessary for any government to succeed.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:17"
+  },
+  {
+   "id": "q064",
+   "text": "Only the government can fairly and effectively regulate organisations.",
+   "a": [
+    -0.5,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -0.5,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:18"
+  },
+  {
+   "id": "q065",
+   "text": "Society requires structure and bureaucracy in order to function.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:19"
+  },
+  {
+   "id": "q066",
+   "text": "Mandatory IDs should be used to ensure public safety.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:20"
+  },
+  {
+   "id": "q067",
+   "text": "In times of crisis, safety becomes more important than civil liberties.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:21"
+  },
+  {
+   "id": "q068",
+   "text": "If you have nothing to hide, you have nothing to fear.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:22"
+  },
+  {
+   "id": "q069",
+   "text": "The government should be less involved in the day to day life of its citizens.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:23"
+  },
+  {
+   "id": "q070",
+   "text": "Without democracy, a society is nothing.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:24"
+  },
+  {
+   "id": "q071",
+   "text": "The smaller the government, the freer the people.",
+   "a": [
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:26"
+  },
+  {
+   "id": "q072",
+   "text": "The government should, at most, provide emergency services and law enforcement.",
+   "a": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:27"
+  },
+  {
+   "id": "q073",
+   "text": "The police were not created to protect the people, but to uphold the status quo by force.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:28"
+  },
+  {
+   "id": "q074",
+   "text": "State schools are a bad idea because our state shouldn't be influencing our children.",
+   "a": [
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:29"
+  },
+  {
+   "id": "q075",
+   "text": "Drugs are harmful and should be banned.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:40"
+  },
+  {
+   "id": "q076",
+   "text": "The death penalty should exist for certain crimes.",
+   "a": [
+    0,
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:41"
+  },
+  {
+   "id": "q077",
+   "text": "Victimless crimes should still be punished.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:42"
+  },
+  {
+   "id": "q078",
+   "text": "Direct democracy is the best form of government.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.0.0"
+  },
+  {
+   "id": "q079",
+   "text": "People should vote issue by issue themselves.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.0.1"
+  },
+  {
+   "id": "q080",
+   "text": "The more people asked, the better chance there is of reaching the best decision.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.1.1"
+  },
+  {
+   "id": "q081",
+   "text": "Elections are an effective way of showing government approval.",
+   "a": [
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.2.0"
+  },
+  {
+   "id": "q082",
+   "text": "Each person should have one vote, each equal to every other.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.2.2"
+  },
+  {
+   "id": "q083",
+   "text": "People should have the power to choose their leaders.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.3.1"
+  },
+  {
+   "id": "q084",
+   "text": "Leaders must be strong or a nation will suffer.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.4.2"
+  },
+  {
+   "id": "q085",
+   "text": "Society could not function without leaders and followers.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.5.1"
+  },
+  {
+   "id": "q086",
+   "text": "Public opinion swings too much with emotional events to be useful for policy making.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.6.2"
+  },
+  {
+   "id": "q087",
+   "text": "Elections are a waste of resources.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.7.0"
+  },
+  {
+   "id": "q088",
+   "text": "Catering to popular opinion is detrimental to a nation.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.7.1"
+  },
+  {
+   "id": "q089",
+   "text": "A nation must obey its leadership without question.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:1.7.2"
+  },
+  {
+   "id": "q090",
+   "text": "Those who disagree with the government should be removed from the country.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.0.0"
+  },
+  {
+   "id": "q091",
+   "text": "The government should monitor all citizens to combat terrorism.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.0.1"
+  },
+  {
+   "id": "q092",
+   "text": "People should not have protections that could hinder discovering their criminal activity.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.0.2"
+  },
+  {
+   "id": "q093",
+   "text": "Police need more power and protection.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.1.0"
+  },
+  {
+   "id": "q094",
+   "text": "A country must be sure to take all measures to enforce its laws.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.1.2"
+  },
+  {
+   "id": "q095",
+   "text": "The government should have access to the emails of suspected terrorists.",
+   "a": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.3.0"
+  },
+  {
+   "id": "q096",
+   "text": "Some freedom must be given up in order to keep people safe.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.3.1"
+  },
+  {
+   "id": "q097",
+   "text": "Absolute freedom makes a society dangerous.",
+   "a": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.3.2"
+  },
+  {
+   "id": "q098",
+   "text": "Cannabis should be legalized.",
+   "originalText": "Marijuana should be legalized",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.4.0"
+  },
+  {
+   "id": "q099",
+   "text": "People should be given freedom whenever it causes little security risk.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.4.1"
+  },
+  {
+   "id": "q100",
+   "text": "The government has no business looking into most people's personal lives.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.4.2"
+  },
+  {
+   "id": "q101",
+   "text": "Police should be regulated more.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.5.1"
+  },
+  {
+   "id": "q102",
+   "text": "Victimless crimes (such as drug use) should not be crimes at all.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.6.0"
+  },
+  {
+   "id": "q103",
+   "text": "Whistleblowers should be strongly protected.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.6.2"
+  },
+  {
+   "id": "q104",
+   "text": "There should be no police force.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.7.1"
+  },
+  {
+   "id": "q105",
+   "text": "People's freedom should have no limits.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.7.2"
+  },
+  {
+   "id": "q106",
+   "text": "The state can be best defined as a monopoly on violence and oppression.",
+   "a": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:25"
+  },
+  {
+   "id": "q107",
+   "text": "Prisons are oppressive and antiquated institutions that need to be abolished.",
+   "a": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:69"
+  },
+  {
+   "id": "q108",
+   "text": "Physician-assisted suicide should be legal.",
+   "a": [
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:32"
+  },
+  {
+   "id": "q109",
+   "text": "A better world will come from automation, science, and technology.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:43"
+  },
+  {
+   "id": "q110",
+   "text": "Children should be educated in religious or traditional values.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:44"
+  },
+  {
+   "id": "q111",
+   "text": "Traditions are of no value on their own.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:45"
+  },
+  {
+   "id": "q112",
+   "text": "Society was better many years ago than it is now.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:50"
+  },
+  {
+   "id": "q113",
+   "text": "It is important that we maintain the traditions of our past.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:51"
+  },
+  {
+   "id": "q114",
+   "text": "Reason is more important than maintaining our culture.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:53"
+  },
+  {
+   "id": "q115",
+   "text": "Same-sex marriage should be legal.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:55"
+  },
+  {
+   "id": "q116",
+   "text": "No cultures are superior to others.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:56"
+  },
+  {
+   "id": "q117",
+   "text": "Sex outside marriage is immoral.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:57"
+  },
+  {
+   "id": "q118",
+   "text": "Abortion should be prohibited in most or all cases.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:59"
+  },
+  {
+   "id": "q119",
+   "text": "Maintaining family values is essential.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:63"
+  },
+  {
+   "id": "q120",
+   "text": "To chase progress at all costs is dangerous.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:64"
+  },
+  {
+   "id": "q121",
+   "text": "Genetic modification is a force for good, even on humans.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:65"
+  },
+  {
+   "id": "q122",
+   "text": "Two consenting individuals should be able to do whatever they want with each other, even if it makes me uncomfortable.",
+   "a": [
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:30"
+  },
+  {
+   "id": "q123",
+   "text": "An individual's body is their own property, and they should be able to do anything they desire to it.",
+   "a": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:31"
+  },
+  {
+   "id": "q124",
+   "text": "Nudism is perfectly natural.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:33"
+  },
+  {
+   "id": "q125",
+   "text": "Gender is a social construct, not a natural state of affairs.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:35"
+  },
+  {
+   "id": "q126",
+   "text": "Autonomy of body extends even to minors, the mentally ill, and serious criminals.",
+   "a": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    1,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:37"
+  },
+  {
+   "id": "q127",
+   "text": "Homosexuality is against my values.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    -0.5,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:38"
+  },
+  {
+   "id": "q128",
+   "text": "Transgender individuals should not be able to adopt children.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:39"
+  },
+  {
+   "id": "q129",
+   "text": "Parents should hold absolute power over their children, as they are older and more experienced.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:44"
+  },
+  {
+   "id": "q130",
+   "text": "Multiculturalism is bad.",
+   "a": [
+    0,
+    0,
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    -0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:45"
+  },
+  {
+   "id": "q131",
+   "text": "Abortion should be legal in all cases.",
+   "a": [
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:4.5.0"
+  },
+  {
+   "id": "q132",
+   "text": "If AI could rule more effectively than humans, then AI should rule.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.0.0"
+  },
+  {
+   "id": "q133",
+   "text": "Automation overall is extremely good for society.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.1.0"
+  },
+  {
+   "id": "q134",
+   "text": "Technological progress is usually good.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.2.2"
+  },
+  {
+   "id": "q135",
+   "text": "Technology is negatively affecting modern society.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.5.0"
+  },
+  {
+   "id": "q136",
+   "text": "The elders in society know the best path for it.",
+   "a": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.6.2"
+  },
+  {
+   "id": "q137",
+   "text": "Traditional medicines are often more effective than modern medicines.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.7.0"
+  },
+  {
+   "id": "q138",
+   "text": "The Internet should be banned.",
+   "a": [
+    0,
+    -0.5,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -0.5,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.7.1"
+  },
+  {
+   "id": "q139",
+   "text": "The oppression of LGBTQ+ people is a major issue that needs to be seriously addressed.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:62"
+  },
+  {
+   "id": "q140",
+   "text": "Traditional gender roles, such as women being homemakers, need to be overcome.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:63"
+  },
+  {
+   "id": "q141",
+   "text": "Marriage is a patriarchal social construct that should be phased out.",
+   "a": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:64"
+  },
+  {
+   "id": "q142",
+   "text": "Minority populations should receive special legal protections.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:67"
+  },
+  {
+   "id": "q143",
+   "text": "Tariffs on international trade are important to encourage local production.",
+   "a": [
+    -0.5,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -0.5,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:5"
+  },
+  {
+   "id": "q144",
+   "text": "The United Nations should be abolished.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:15"
+  },
+  {
+   "id": "q145",
+   "text": "I support regional unions, such as the European Union or the African Union.",
+   "originalText": "I support regional unions, such as the European Union.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:17"
+  },
+  {
+   "id": "q146",
+   "text": "It is important to maintain our national sovereignty.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:18"
+  },
+  {
+   "id": "q147",
+   "text": "A united world government would be beneficial to mankind.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:19"
+  },
+  {
+   "id": "q148",
+   "text": "International aid is a waste of money.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:23"
+  },
+  {
+   "id": "q149",
+   "text": "My nation is great.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:24"
+  },
+  {
+   "id": "q150",
+   "text": "Research should be conducted on an international scale.",
+   "a": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:25"
+  },
+  {
+   "id": "q151",
+   "text": "Governments should be accountable to the international community.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:26"
+  },
+  {
+   "id": "q152",
+   "text": "Our nation's values should be spread as much as possible.",
+   "a": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:29"
+  },
+  {
+   "id": "q153",
+   "text": "Regardless of political opinions, it is important to side with your country.",
+   "a": [
+    0,
+    -0.5,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    -0.5,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:36"
+  },
+  {
+   "id": "q154",
+   "text": "Governments should be as concerned about foreigners as they are about their own citizens.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:67"
+  },
+  {
+   "id": "q155",
+   "text": "We are first and foremost citizens of Earth.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.0.1"
+  },
+  {
+   "id": "q156",
+   "text": "In order for humanity to survive, we must get past having separate nations.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.0.2"
+  },
+  {
+   "id": "q157",
+   "text": "The United Nations needs more power.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.1.0"
+  },
+  {
+   "id": "q158",
+   "text": "The United Nations should have a military to enforce its resolutions.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.1.1"
+  },
+  {
+   "id": "q159",
+   "text": "Having independent nations with the risk of global conflict creates a large threat to humanity as a whole.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.1.2"
+  },
+  {
+   "id": "q160",
+   "text": "Nations fighting among each other gets in the way of progress.",
+   "a": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.2.2"
+  },
+  {
+   "id": "q161",
+   "text": "International trade is generally beneficial.",
+   "a": [
+    0.5,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0.5,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.3.0"
+  },
+  {
+   "id": "q162",
+   "text": "Alliances are important for protecting a nation.",
+   "a": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.3.1"
+  },
+  {
+   "id": "q163",
+   "text": "My nation is closer to my views than most nations in the world.",
+   "a": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.4.1"
+  },
+  {
+   "id": "q164",
+   "text": "I am proud to be in my country.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.4.2"
+  },
+  {
+   "id": "q165",
+   "text": "Alliances can pose a threat to a nation's sovereignty.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.5.1"
+  },
+  {
+   "id": "q166",
+   "text": "National cultures are important to protect.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.5.2"
+  },
+  {
+   "id": "q167",
+   "text": "My nation should stay out of international affairs.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.6.0"
+  },
+  {
+   "id": "q168",
+   "text": "Nobody in other countries has our best interests in mind.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.6.2"
+  },
+  {
+   "id": "q169",
+   "text": "Diplomacy only hurts nations.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.7.0"
+  },
+  {
+   "id": "q170",
+   "text": "There should not be international law.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.7.1"
+  },
+  {
+   "id": "q171",
+   "text": "Any deals other countries want must be bad for us.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:2.7.2"
+  },
+  {
+   "id": "q172",
+   "text": "Foreigners should never enter the country.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.0.0"
+  },
+  {
+   "id": "q173",
+   "text": "We should not allow any refugees.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.0.1"
+  },
+  {
+   "id": "q174",
+   "text": "Only our national language(s) should be spoken in our country.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.0.2"
+  },
+  {
+   "id": "q175",
+   "text": "Only extremely talented immigrants, if that, should be permitted to enter the country.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.1.0"
+  },
+  {
+   "id": "q176",
+   "text": "If we accept migrants at all, it is important that they assimilate into our culture.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.1.1"
+  },
+  {
+   "id": "q177",
+   "text": "Immigrants can never really adapt to our way of life.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.1.2"
+  },
+  {
+   "id": "q178",
+   "text": "In general, immigrants are bad for the country.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.2.0"
+  },
+  {
+   "id": "q179",
+   "text": "Illegal immigrants should be deported in most or all cases.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.3.0"
+  },
+  {
+   "id": "q180",
+   "text": "Immigrants should be expected to learn the language of the country.",
+   "a": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.3.1"
+  },
+  {
+   "id": "q181",
+   "text": "Border protection is important.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.3.2"
+  },
+  {
+   "id": "q182",
+   "text": "We should be taking in more refugees.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.4.0"
+  },
+  {
+   "id": "q183",
+   "text": "Immigrants are a net positive.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.4.1"
+  },
+  {
+   "id": "q184",
+   "text": "We should be more accepting to other cultures.",
+   "a": [
+    0,
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.5.1"
+  },
+  {
+   "id": "q185",
+   "text": "All societies are a blend of cultures.",
+   "a": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.5.2"
+  },
+  {
+   "id": "q186",
+   "text": "Everybody should speak at least two languages.",
+   "a": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.6.0"
+  },
+  {
+   "id": "q187",
+   "text": "All humans share a common identity.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.6.1"
+  },
+  {
+   "id": "q188",
+   "text": "Our culture would be better with other cultures mixed in more.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.6.2"
+  },
+  {
+   "id": "q189",
+   "text": "Anybody who wants to enter the country should be able to.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.7.1"
+  },
+  {
+   "id": "q190",
+   "text": "The benefits of open borders would outweigh the costs.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:8.7.2"
+  },
+  {
+   "id": "q191",
+   "text": "I would be willing to sacrifice economic resources in my home country in order to help other countries.",
+   "a": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:39"
+  },
+  {
+   "id": "q192",
+   "text": "Policies that enable mass immigration are naïve and should not be implemented.",
+   "a": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:70"
+  },
+  {
+   "id": "q193",
+   "text": "Environmental regulations are essential.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:42"
+  },
+  {
+   "id": "q194",
+   "text": "Climate change is currently one of the greatest threats to our way of life.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:48"
+  },
+  {
+   "id": "q195",
+   "text": "It is important that we work as a united world to combat climate change.",
+   "a": [
+    0,
+    0,
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0.5,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:49"
+  },
+  {
+   "id": "q196",
+   "text": "It is important that we think in the long term, beyond our lifespans.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:52"
+  },
+  {
+   "id": "q197",
+   "text": "Animals deserve certain universal rights.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:34"
+  },
+  {
+   "id": "q198",
+   "text": "Testing products on animals is ethical.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.2.1"
+  },
+  {
+   "id": "q199",
+   "text": "We must go back to a basic way of life without modern conveniences.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:7.7.2"
+  },
+  {
+   "id": "q200",
+   "text": "Measures to address environmental issues are unacceptable if they result in significant decreases in production and quality of life.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:50"
+  },
+  {
+   "id": "q201",
+   "text": "It is foolish to expect renewable energy sources to be able to replace fossil fuels.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:51"
+  },
+  {
+   "id": "q202",
+   "text": "Industrialized farming practices must be abolished even if it leads to lower outputs.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:52"
+  },
+  {
+   "id": "q203",
+   "text": "Experimental environmentally-friendly food sources like cultured meat are worth investing in.",
+   "a": [
+    0,
+    0,
+    0.5,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0.5,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:54"
+  },
+  {
+   "id": "q204",
+   "text": "Personal motor vehicles, such as cars, should be replaced with free public transport.",
+   "a": [
+    -0.5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -0.5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:55"
+  },
+  {
+   "id": "q205",
+   "text": "It is acceptable for humanity to suffer to some notable extent in order to preserve the natural ecosystem.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:56"
+  },
+  {
+   "id": "q206",
+   "text": "We must radically alter our food consumption in order to limit the exploitation of nature.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:57"
+  },
+  {
+   "id": "q207",
+   "text": "Human population growth must be curbed to prevent an ecological disaster.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:58"
+  },
+  {
+   "id": "q208",
+   "text": "Some small scale destruction of nature is acceptable if it notably benefits humanity.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:59"
+  },
+  {
+   "id": "q209",
+   "text": "Humanity must return to the primitive ways of the past to overcome long-term climate issues.",
+   "a": [
+    0,
+    0,
+    -0.5,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    -0.5,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:60"
+  },
+  {
+   "id": "q210",
+   "text": "My religious values should be spread as much as possible.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:28"
+  },
+  {
+   "id": "q211",
+   "text": "Religion should play a role in government.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:46"
+  },
+  {
+   "id": "q212",
+   "text": "Religious institutions should be taxed the same way other institutions are taxed.",
+   "originalText": "Churches should be taxed the same way other institutions are taxed.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:47"
+  },
+  {
+   "id": "q213",
+   "text": "One cannot be moral without religion.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "SapplyValues",
+   "sourceRef": "sv:43"
+  },
+  {
+   "id": "q214",
+   "text": "Religion should be banned.",
+   "a": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.0.0"
+  },
+  {
+   "id": "q215",
+   "text": "Faith is complete nonsense.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.0.1"
+  },
+  {
+   "id": "q216",
+   "text": "Religion must decline for society to progress.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.0.2"
+  },
+  {
+   "id": "q217",
+   "text": "Religious clothing should be banned from public.",
+   "a": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.1.0"
+  },
+  {
+   "id": "q218",
+   "text": "There is no higher power.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.1.1"
+  },
+  {
+   "id": "q219",
+   "text": "The government should not fund any religious organizations in any way.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.1.2"
+  },
+  {
+   "id": "q220",
+   "text": "Every religion must be looked upon equally by the government.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.2.1"
+  },
+  {
+   "id": "q221",
+   "text": "Religion should be removed from everything in our government.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.2.2"
+  },
+  {
+   "id": "q222",
+   "text": "Religion does not belong in government.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.3.0"
+  },
+  {
+   "id": "q223",
+   "text": "Laws should not be based on religion.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.3.1"
+  },
+  {
+   "id": "q224",
+   "text": "There must be a separation between religion and state.",
+   "originalText": "There must be a separation between church and state",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.3.2"
+  },
+  {
+   "id": "q225",
+   "text": "I believe there is something after death.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.4.0"
+  },
+  {
+   "id": "q226",
+   "text": "Religion is beneficial for society.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.4.1"
+  },
+  {
+   "id": "q227",
+   "text": "I believe in a higher power.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.5.0"
+  },
+  {
+   "id": "q228",
+   "text": "Religious organizations often provide better assistance to the poor than the government does.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.5.1"
+  },
+  {
+   "id": "q229",
+   "text": "Children should be educated in religious values.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.5.2"
+  },
+  {
+   "id": "q230",
+   "text": "Religion usually provides the truth.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.6.0"
+  },
+  {
+   "id": "q231",
+   "text": "Theocracy is a good system of government.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.7.0"
+  },
+  {
+   "id": "q232",
+   "text": "The government should support and only recognize one religion.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.7.1"
+  },
+  {
+   "id": "q233",
+   "text": "Most bad things happening in the world are caused by us turning away from religion.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:6.7.2"
+  },
+  {
+   "id": "q234",
+   "text": "Religions overall have a mostly positive effect and should remain influential in society.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:66"
+  },
+  {
+   "id": "q235",
+   "text": "Military action by our nation is often necessary to protect it.",
+   "a": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:16"
+  },
+  {
+   "id": "q236",
+   "text": "It is more important to retain peaceful relations than to further our strength.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:20"
+  },
+  {
+   "id": "q237",
+   "text": "Wars do not need to be justified to other countries.",
+   "a": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    -0.5,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:21"
+  },
+  {
+   "id": "q238",
+   "text": "Military spending is a waste of money.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:22"
+  },
+  {
+   "id": "q239",
+   "text": "Even when protesting an authoritarian government, violence is not acceptable.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "8values",
+   "sourceRef": "8v:27"
+  },
+  {
+   "id": "q240",
+   "text": "War is needed to make an economy thrive.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.0.0"
+  },
+  {
+   "id": "q241",
+   "text": "A constant state of war benefits a country.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.0.1"
+  },
+  {
+   "id": "q242",
+   "text": "There should be compulsory military service.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.1.0"
+  },
+  {
+   "id": "q243",
+   "text": "Countries that do not serve our interests should be toppled.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.1.1"
+  },
+  {
+   "id": "q244",
+   "text": "Only those who served in the military should be able to gain power in government.",
+   "a": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    -0.5,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.1.2"
+  },
+  {
+   "id": "q245",
+   "text": "Countries that violate human rights should be toppled.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.2.1"
+  },
+  {
+   "id": "q246",
+   "text": "A military option should always be considered.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.2.2"
+  },
+  {
+   "id": "q247",
+   "text": "A government must maintain a strong military to defend itself.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.3.0"
+  },
+  {
+   "id": "q248",
+   "text": "A nation usually needs a military in order to survive.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.3.1"
+  },
+  {
+   "id": "q249",
+   "text": "We should respect those who have served in our military.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.3.2"
+  },
+  {
+   "id": "q250",
+   "text": "Diplomatic options should always be tried before war is even considered.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.4.1"
+  },
+  {
+   "id": "q251",
+   "text": "Lasting peace leads to prosperity.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.5.1"
+  },
+  {
+   "id": "q252",
+   "text": "War usually leads to worse outcomes.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.5.2"
+  },
+  {
+   "id": "q253",
+   "text": "We have no right to militarily intervene in other nations.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.6.1"
+  },
+  {
+   "id": "q254",
+   "text": "Countries fall apart with constant war.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.6.2"
+  },
+  {
+   "id": "q255",
+   "text": "War is never justified.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.7.0"
+  },
+  {
+   "id": "q256",
+   "text": "In the modern era, militaries aren't really necessary.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.7.1"
+  },
+  {
+   "id": "q257",
+   "text": "Nations should not maintain a military.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:3.7.2"
+  },
+  {
+   "id": "q258",
+   "text": "Oppressed peoples have the right to engage in a violent uprising when all other options have been exhausted.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1,
+    0
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:9"
+  },
+  {
+   "id": "q259",
+   "text": "There is no need for a national government.",
+   "a": [
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0.5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.0.0"
+  },
+  {
+   "id": "q260",
+   "text": "Regions within a country should have their own militaries.",
+   "originalText": "Subdivisions of nations should have their own militaries",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.0.1"
+  },
+  {
+   "id": "q261",
+   "text": "Regional and local laws should take precedence over national laws.",
+   "originalText": "State and local laws should have precedence over national laws",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.1.0"
+  },
+  {
+   "id": "q262",
+   "text": "The national government can't understand what the people need.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.1.1"
+  },
+  {
+   "id": "q263",
+   "text": "People should hold more loyalty to their region than to their country.",
+   "originalText": "People should hold more loyalty to their local state than their country.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.1.2"
+  },
+  {
+   "id": "q264",
+   "text": "Local governments should have more power than they currently do.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.2.0"
+  },
+  {
+   "id": "q265",
+   "text": "Laws should vary from area to area and culture to culture within a country.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.2.1"
+  },
+  {
+   "id": "q266",
+   "text": "It's a good idea to test a policy in one region rather than implementing it nationwide right away.",
+   "originalText": "It's a good idea to test a policy in one state rather than implementing it nationwide right away",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.2.2"
+  },
+  {
+   "id": "q267",
+   "text": "Local governments can understand their citizens better than the national government could.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.3.0"
+  },
+  {
+   "id": "q268",
+   "text": "Local governments address issues that the national government would never touch without them.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.3.1"
+  },
+  {
+   "id": "q269",
+   "text": "Local governments give each region good representation of their views.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.3.2"
+  },
+  {
+   "id": "q270",
+   "text": "A country cannot function without a national government.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.4.0"
+  },
+  {
+   "id": "q271",
+   "text": "The national government protects minorities better than some local governments do.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.4.1"
+  },
+  {
+   "id": "q272",
+   "text": "There are many issues that it does not make sense to address at a local level.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "d": [
+    -1.7,
+    -0.9,
+    -0.09999999999999998,
+    0.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.4.2"
+  },
+  {
+   "id": "q273",
+   "text": "The national government needs more power.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.5.0"
+  },
+  {
+   "id": "q274",
+   "text": "Regions should not be able to exempt themselves from national laws.",
+   "originalText": "Subdivisions should not be able to exempt from national laws",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.5.1"
+  },
+  {
+   "id": "q275",
+   "text": "People should think of themselves as citizens of their nation rather than of their region.",
+   "originalText": "People should think of themselves as citizens of their nation rather than their state",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.5.2"
+  },
+  {
+   "id": "q276",
+   "text": "A group of regions without a strong national government is merely an alliance, not a nation.",
+   "originalText": "A group of states without a strong national government is merely an alliance, not a nation",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.6.0"
+  },
+  {
+   "id": "q277",
+   "text": "A national government must be strong to adequately protect all its citizens.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.6.1"
+  },
+  {
+   "id": "q278",
+   "text": "Regions cannot function without a strong national government.",
+   "originalText": "States cannot function without a strong national government",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -0.7,
+    0.09999999999999998,
+    0.9,
+    1.7
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.6.2"
+  },
+  {
+   "id": "q279",
+   "text": "There is no need for local or regional governments.",
+   "originalText": "There is no need for local or state governments",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.7.0"
+  },
+  {
+   "id": "q280",
+   "text": "Laws should be completely consistent within all regions of a nation.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.7.1"
+  },
+  {
+   "id": "q281",
+   "text": "Strong regions weaken a nation.",
+   "originalText": "Strong states weaken a nation",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "d": [
+    -0.19999999999999996,
+    0.6,
+    1.4,
+    2.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -1
+   ],
+   "source": "9Axes",
+   "sourceRef": "9a:0.7.2"
+  },
+  {
+   "id": "q282",
+   "text": "An economy is generally designed better when it is organized bottom-up rather than top-down.",
+   "a": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:20"
+  },
+  {
+   "id": "q283",
+   "text": "A centrally planned economy based around computers is a concept worth investigating.",
+   "a": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "d": [
+    -1.2,
+    -0.4,
+    0.4,
+    1.2
+   ],
+   "load": [
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -0.5
+   ],
+   "source": "LeftValues",
+   "sourceRef": "lv:22"
+  }
+ ]
+}

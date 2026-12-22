@@ -1,0 +1,19 @@
+{
+  "name": "polcompass",
+  "private": true,
+  "type": "module",
+  "description": "Adaptive 8-axis political test (MIRT + CAT)",
+  "scripts": {
+    "bank": "node src/items/build-bank.ts",
+    "quiz": "node src/cli.ts",
+    "sim": "node src/sim/run-synthetic.ts",
+    "agents": "node src/agents/run-agents.ts",
+    "train": "node src/train/train-agents.ts",
+    "test": "node --test src/",
+    "site": "node scripts/build-site.ts",
+    "serve": "python3 -m http.server 8080 -d site"
+  },
+  "engines": {
+    "node": ">=23.6"
+  }
+}

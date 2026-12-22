@@ -127,7 +127,11 @@ const actions = {
   undo() {
     const s = state.session;
     if (state.view !== "quiz" || !s?.responses.length) return;
-    s.undo();
+    const r = s.undo();
+    // Show the undone question again instead of a freshly picked one.
+    state.current = r.item;
+    state.currentFor = s;
+    state.currentAt = s.responses.length;
     saveProgress();
     render();
   },
@@ -377,7 +381,13 @@ function textMeter(frac, cells = 16) {
 
 function viewQuiz() {
   const s = state.session;
-  state.current = s.next();
+  // Pick a new question only after the answer count changes; re-renders
+  // (language switch, help overlay) must keep the same question on screen.
+  if (state.currentFor !== s || state.currentAt !== s.responses.length || !state.current) {
+    state.current = s.next();
+    state.currentFor = s;
+    state.currentAt = s.responses.length;
+  }
   if (!state.current) {
     saveProgress();
     state.view = "result";

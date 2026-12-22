@@ -1,0 +1,248 @@
+{
+  "types": [
+    { "id": "egalitarian", "members": ["Social democrat", "Democratic socialist", "Left-wing populist", "Christian socialist", "Old-left union worker"], "figures": ["rawls", "fdr"] },
+    { "id": "revolutionary", "members": ["Marxist-Leninist"], "figures": ["marx", "engels"] },
+    { "id": "communard", "members": ["Anarcho-communist", "Libertarian socialist"], "figures": ["bakunin", "proudhon"] },
+    { "id": "sovereign", "members": ["Anarcho-capitalist", "Free-market libertarian"], "figures": ["nozick", "friedman"] },
+    { "id": "technocrat", "members": ["Neoliberal globalist", "Technocratic centrist", "Techno-optimist"], "figures": ["smith", "keynes"] },
+    { "id": "devout", "members": ["Religious conservative", "Islamist conservative", "Ultra-orthodox religious"], "figures": ["augustine", "aquinas"] },
+    { "id": "communitarian", "members": ["Christian democrat", "Confucian communitarian"], "figures": ["confucius", "burke"] },
+    { "id": "patriot", "members": ["Right-wing populist", "Hindu nationalist", "Isolationist paleoconservative"], "figures": ["washington", "troosevelt"] },
+    { "id": "sentinel", "members": ["Military nationalist", "Law-and-order conservative", "Far-right ultranationalist"], "figures": ["hobbes", "bismarck"] },
+    { "id": "modernizer", "members": ["Developmental-state supporter", "Centralizing modernizer"], "figures": ["hamilton", "leekuanyew"] },
+    { "id": "rooted", "members": ["Rural traditionalist", "Monarchist traditionalist"], "figures": ["chesterton", "demaistre"] },
+    { "id": "steward", "members": ["Green ecologist", "Degrowth eco-socialist", "Indigenous rights advocate"], "figures": ["carson", "leopold"] },
+    { "id": "progressive", "members": ["Progressive liberal", "Feminist activist", "Secular humanist", "Liberal internationalist"], "figures": ["wollstonecraft", "mlk"] },
+    { "id": "peacemaker", "members": ["Pacifist", "Buddhist traditionalist"], "figures": ["erasmus", "kant"] },
+    { "id": "localist", "members": ["Regionalist autonomist"], "figures": ["tocqueville", "schumacher"] },
+    { "id": "moderate", "members": ["Moderate centrist", "Small business owner"], "figures": ["aristotle", "montesquieu"] }
+  ],
+  "en": {
+    "egalitarian": {
+      "name": "The Egalitarian",
+      "tagline": "A fair society is one nobody is left behind in.",
+      "desc": "You judge a society by how its least advantaged members live. You accept markets as useful tools, but you want them bounded by strong public services, workers' rights and fair taxation. Democracy, for you, is incomplete without economic security.",
+      "beliefs": ["Healthcare and education are rights, not products", "Great inequality corrodes democracy", "Organised labour balances organised capital"],
+      "tension": "How much redistribution can a society sustain before it slows the growth that funds it?"
+    },
+    "revolutionary": {
+      "name": "The Revolutionary",
+      "tagline": "The system cannot be repaired, only replaced.",
+      "desc": "You see history as a struggle between classes and today's institutions as instruments of the class that owns. Reform, in your view, only postpones the problem. You favour collective ownership and a disciplined movement capable of taking and holding power.",
+      "beliefs": ["Private ownership of production is the root of exploitation", "A planned economy can meet needs that markets ignore", "Real change requires organised power, not polite petitions"],
+      "tension": "How do you keep a state strong enough to transform society from becoming a new ruling class?"
+    },
+    "communard": {
+      "name": "The Communard",
+      "tagline": "No masters — neither bosses nor states.",
+      "desc": "You want equality and freedom at the same time, and you distrust anyone who says you must choose. Your ideal is a federation of self-governing communities and workplaces, cooperating as equals. Power, wherever it concentrates, is what you question first.",
+      "beliefs": ["Hierarchy must justify itself — most of it cannot", "Workers should run their own workplaces", "Mutual aid is as natural as competition"],
+      "tension": "Without any central authority, who protects a community from a stronger neighbour?"
+    },
+    "sovereign": {
+      "name": "The Sovereign Individual",
+      "tagline": "Your life, your property, your choice.",
+      "desc": "You start from the individual: people own themselves and what they earn, and voluntary exchange is the fairest way to organise society. You see most state power as coercion, however good its intentions. Free markets, to you, are freedom applied to economics.",
+      "beliefs": ["Taxation beyond the minimum is taking without consent", "Markets coordinate better than planners", "Personal choices are nobody else's business"],
+      "tension": "What happens to those who lose in a free market through no fault of their own?"
+    },
+    "technocrat": {
+      "name": "The Technocrat",
+      "tagline": "Follow the evidence, open the borders, build the future.",
+      "desc": "You are a pragmatic optimist. Trade, science and competent institutions have made humanity richer than ever, and you want more of all three. You prefer policies that work over policies that feel right, and you are comfortable with international rules and expert-led governance.",
+      "beliefs": ["Open trade lifts nations out of poverty", "Technology solves more problems than it creates", "Good policy is measured, tested and revised"],
+      "tension": "When experts and voters disagree, whose judgement should decide?"
+    },
+    "devout": {
+      "name": "The Devout",
+      "tagline": "A society without God loses its moral compass.",
+      "desc": "Your politics grows out of your faith. You believe moral truth is not invented by majorities, and that law, family and education should reflect it. You see secular modernity as spiritually hollow, and religious community as the foundation of a decent life.",
+      "beliefs": ["Morality rests on a higher law", "Family and faith come before the state", "Religion deserves a place in public life"],
+      "tension": "In a society of many faiths, whose religion shapes the law?"
+    },
+    "communitarian": {
+      "name": "The Communitarian",
+      "tagline": "We are formed by the communities we belong to.",
+      "desc": "You value harmony, duty and the institutions that hold people together: family, church, neighbourhood, nation. You favour a social market economy and gradual change. Individual rights matter to you, but so do the obligations that come with belonging.",
+      "beliefs": ["Rights and responsibilities go together", "Stability is a public good", "Markets should serve society, not the reverse"],
+      "tension": "When does the community's claim on you become pressure to conform?"
+    },
+    "patriot": {
+      "name": "The Patriot",
+      "tagline": "Our nation first — its people, borders and culture.",
+      "desc": "You believe a nation is a community with a shared home and history, and that governments owe loyalty first to their own citizens. You are sceptical of global institutions, mass immigration and elites who seem more at home abroad than among ordinary people.",
+      "beliefs": ["National sovereignty is not negotiable", "Borders and a shared culture make trust possible", "Elites have neglected ordinary citizens"],
+      "tension": "Where does love of one's own people end and suspicion of others begin?"
+    },
+    "sentinel": {
+      "name": "The Sentinel",
+      "tagline": "Without order and strength, freedom cannot survive.",
+      "desc": "You see the world as a dangerous place and the state's first duty as protection. A strong military, firm policing and decisive leadership are, to you, the foundations everything else rests on. You are willing to trade some liberty for security.",
+      "beliefs": ["Security is the precondition of every other right", "Strength deters aggression", "Laws mean nothing unless they are enforced"],
+      "tension": "Who guards the guardians once they hold all the power?"
+    },
+    "modernizer": {
+      "name": "The Modernizer",
+      "tagline": "A capable state can transform a country in one generation.",
+      "desc": "You admire governments that set long-term goals and deliver: roads, industry, schools, growth. You care more about results than ideology, and you see local interests and endless debate as obstacles to national progress. Strong central institutions are your engine of development.",
+      "beliefs": ["Development needs direction, not drift", "National unity beats regional fragmentation", "Effective government earns legitimacy through results"],
+      "tension": "Can a state that overrides dissent for growth ever learn to tolerate it?"
+    },
+    "rooted": {
+      "name": "The Rooted",
+      "tagline": "What has lasted for centuries deserves respect.",
+      "desc": "You trust the wisdom stored in custom, faith, land and inherited institutions more than the plans of reformers. You value continuity, hierarchy and the slow rhythms of traditional life. Change, for you, should be rare and earn its place.",
+      "beliefs": ["Traditions carry knowledge no single generation has", "Local roots matter more than abstract ideals", "Not every innovation is progress"],
+      "tension": "Which traditions deserve keeping, and who decides when one has outlived its purpose?"
+    },
+    "steward": {
+      "name": "The Green Steward",
+      "tagline": "There is no economy on a dead planet.",
+      "desc": "You see humanity as part of nature, not its owner. Climate change and ecological collapse are, to you, the defining issues of the century, and they require deep changes in how we produce, consume and govern. Future generations are your constituency.",
+      "beliefs": ["Ecological limits are real and non-negotiable", "Endless growth is incompatible with a finite planet", "Global problems need global cooperation"],
+      "tension": "How do you ask people to sacrifice today for benefits they may never see?"
+    },
+    "progressive": {
+      "name": "The Progressive",
+      "tagline": "Every person, equal in dignity and in law.",
+      "desc": "You believe moral progress is real and unfinished. You champion civil liberties, equality between genders and groups, secular reason and international cooperation. You see inherited prejudice, not human nature, as the main obstacle to a better society.",
+      "beliefs": ["Discrimination must be actively dismantled", "Individuals define their own identities and lives", "Human rights apply across borders"],
+      "tension": "How fast can a society change before part of it feels left behind and pushes back?"
+    },
+    "peacemaker": {
+      "name": "The Peacemaker",
+      "tagline": "Violence solves nothing it does not also poison.",
+      "desc": "You hold that war and coercion corrupt even the causes they claim to serve. You favour diplomacy, compassion and patient persuasion, whether drawn from faith, philosophy or experience. Military power, for you, is a symptom of failure rather than a source of pride.",
+      "beliefs": ["Every war is a failure of politics", "Nations should not interfere by force in other nations", "Inner restraint is the root of outer peace"],
+      "tension": "What does a peaceful society do when it faces an aggressor who is not?"
+    },
+    "localist": {
+      "name": "The Localist",
+      "tagline": "Power belongs as close to the people as possible.",
+      "desc": "You believe people govern themselves best in communities they know and can influence. Distant capitals, in your view, impose one-size-fits-all rules on very different places. You support regional autonomy, local democracy and institutions built on a human scale.",
+      "beliefs": ["Decisions should be made at the lowest workable level", "Regions differ and laws should be allowed to differ too", "Small institutions are more accountable"],
+      "tension": "Who protects minorities inside a region from its own majority?"
+    },
+    "moderate": {
+      "name": "The Moderate",
+      "tagline": "Most truths sit somewhere in the middle.",
+      "desc": "You distrust grand ideologies and prefer to judge issues one at a time. You value balance between markets and state, freedom and order, change and continuity. Compromise, for you, is not weakness but the way free societies stay together.",
+      "beliefs": ["Extremes on any side end badly", "Practical results beat ideological purity", "Power should be divided and checked"],
+      "tension": "When is the middle ground wisdom, and when is it avoiding a hard choice?"
+    }
+  },
+  "uk": {
+    "egalitarian": {
+      "name": "Егалітарист",
+      "tagline": "Справедливе суспільство — те, де нікого не залишають позаду.",
+      "desc": "Ви оцінюєте суспільство за тим, як живуть його найменш захищені члени. Ринок для вас — корисний інструмент, але його мають обмежувати сильні публічні послуги, права працівників і справедливі податки. Демократія без економічної безпеки, на вашу думку, неповна.",
+      "beliefs": ["Медицина та освіта — права, а не товари", "Велика нерівність руйнує демократію", "Організована праця врівноважує організований капітал"],
+      "tension": "Скільки перерозподілу витримає суспільство, перш ніж сповільниться зростання, яке його фінансує?"
+    },
+    "revolutionary": {
+      "name": "Революціонер",
+      "tagline": "Систему не можна полагодити — лише замінити.",
+      "desc": "Ви бачите історію як боротьбу класів, а сучасні інституції — як знаряддя класу власників. Реформи, на вашу думку, лише відкладають проблему. Ви обстоюєте колективну власність і дисципліновий рух, здатний здобути й утримати владу.",
+      "beliefs": ["Приватна власність на засоби виробництва — корінь експлуатації", "Планова економіка може задовольнити потреби, які ринок ігнорує", "Справжні зміни потребують організованої сили, а не ввічливих петицій"],
+      "tension": "Як не дати державі, достатньо сильній для перебудови суспільства, стати новим правлячим класом?"
+    },
+    "communard": {
+      "name": "Комунар",
+      "tagline": "Жодних господарів — ні босів, ні держав.",
+      "desc": "Ви прагнете рівності й свободи водночас і не довіряєте тим, хто каже, що треба обирати. Ваш ідеал — федерація самоврядних громад і підприємств, які співпрацюють як рівні. Влада, хоч би де вона зосереджувалася, — перше, що ви ставите під сумнів.",
+      "beliefs": ["Ієрархія мусить себе виправдати — і здебільшого не може", "Працівники мають самі керувати своїми підприємствами", "Взаємодопомога так само природна, як конкуренція"],
+      "tension": "Хто захистить громаду від сильнішого сусіда, якщо немає жодної центральної влади?"
+    },
+    "sovereign": {
+      "name": "Суверенна особистість",
+      "tagline": "Твоє життя, твоя власність, твій вибір.",
+      "desc": "Ваша точка відліку — людина: вона належить сама собі й тому, що заробила, а добровільний обмін — найсправедливіший спосіб організувати суспільство. Більшість державної влади ви вважаєте примусом, хай навіть із добрими намірами. Вільний ринок для вас — це свобода, застосована до економіки.",
+      "beliefs": ["Податки понад мінімум — це вилучення без згоди", "Ринки координують краще за планувальників", "Особистий вибір — нікого більше не обходить"],
+      "tension": "Що буде з тими, хто програє на вільному ринку не зі своєї вини?"
+    },
+    "technocrat": {
+      "name": "Технократ",
+      "tagline": "Слідуй фактам, відкривай кордони, будуй майбутнє.",
+      "desc": "Ви — прагматичний оптиміст. Торгівля, наука й компетентні інституції зробили людство багатшим, ніж будь-коли, і ви хочете більше всього цього. Політика, яка працює, для вас важливіша за політику, яка добре звучить, а міжнародні правила та експертне врядування вас не лякають.",
+      "beliefs": ["Відкрита торгівля виводить країни з бідності", "Технології розв'язують більше проблем, ніж створюють", "Добру політику вимірюють, перевіряють і вдосконалюють"],
+      "tension": "Коли експерти й виборці розходяться, чиє судження має бути вирішальним?"
+    },
+    "devout": {
+      "name": "Віруючий",
+      "tagline": "Суспільство без Бога втрачає моральний компас.",
+      "desc": "Ваша політика виростає з віри. Ви переконані, що моральну істину не вигадує більшість і що закон, родина та освіта мають її відображати. Світську сучасність ви вважаєте духовно порожньою, а релігійну громаду — основою гідного життя.",
+      "beliefs": ["Мораль спирається на вищий закон", "Родина й віра важливіші за державу", "Релігія заслуговує на місце в публічному житті"],
+      "tension": "У суспільстві багатьох вір — чия релігія формує закон?"
+    },
+    "communitarian": {
+      "name": "Комунітарист",
+      "tagline": "Нас формують спільноти, до яких ми належимо.",
+      "desc": "Ви цінуєте гармонію, обов'язок та інституції, що тримають людей разом: родину, церкву, сусідство, націю. Ви за соціальну ринкову економіку й поступові зміни. Права особи для вас важливі, але так само важливі й обов'язки, що йдуть із належністю.",
+      "beliefs": ["Права й обов'язки нероздільні", "Стабільність — це суспільне благо", "Ринок має служити суспільству, а не навпаки"],
+      "tension": "Коли вимоги спільноти перетворюються на тиск підкорятися?"
+    },
+    "patriot": {
+      "name": "Патріот",
+      "tagline": "Наша нація понад усе — її люди, кордони й культура.",
+      "desc": "Для вас нація — це спільнота зі спільним домом та історією, а уряд передусім винен вірність власним громадянам. Ви скептично ставитеся до глобальних інституцій, масової імміграції та еліт, яким, здається, затишніше за кордоном, ніж серед звичайних людей.",
+      "beliefs": ["Національний суверенітет не підлягає торгу", "Кордони й спільна культура уможливлюють довіру", "Еліти знехтували звичайними громадянами"],
+      "tension": "Де закінчується любов до свого народу й починається підозра до інших?"
+    },
+    "sentinel": {
+      "name": "Вартовий",
+      "tagline": "Без порядку й сили свобода не виживе.",
+      "desc": "Світ для вас — небезпечне місце, а перший обов'язок держави — захист. Сильна армія, рішуча поліція й твердий провід — фундамент, на якому тримається все інше. Ви готові поступитися частиною свободи заради безпеки.",
+      "beliefs": ["Безпека — передумова всіх інших прав", "Сила стримує агресію", "Закони нічого не варті, якщо їх не виконують"],
+      "tension": "Хто вартуватиме вартових, коли вся влада в їхніх руках?"
+    },
+    "modernizer": {
+      "name": "Модернізатор",
+      "tagline": "Спроможна держава може змінити країну за одне покоління.",
+      "desc": "Ви захоплюєтеся урядами, які ставлять довгострокові цілі й досягають їх: дороги, промисловість, школи, зростання. Результат для вас важливіший за ідеологію, а місцеві інтереси й нескінченні дебати — перешкоди національному поступу. Сильні центральні інституції — ваш двигун розвитку.",
+      "beliefs": ["Розвиток потребує курсу, а не дрейфу", "Національна єдність краща за регіональну роздробленість", "Ефективна влада здобуває легітимність результатами"],
+      "tension": "Чи може держава, що придушує незгоду заради зростання, колись навчитися її терпіти?"
+    },
+    "rooted": {
+      "name": "Укорінений",
+      "tagline": "Те, що витримало століття, заслуговує на повагу.",
+      "desc": "Ви більше довіряєте мудрості звичаїв, віри, землі та успадкованих інституцій, ніж планам реформаторів. Ви цінуєте тяглість, ієрархію та неквапливий ритм традиційного життя. Зміни, на вашу думку, мають бути рідкісними й заслуженими.",
+      "beliefs": ["Традиції зберігають знання, яких немає в жодного окремого покоління", "Місцеве коріння важливіше за абстрактні ідеали", "Не кожна новація — це прогрес"],
+      "tension": "Які традиції варто зберегти — і хто вирішує, що якась уже віджила своє?"
+    },
+    "steward": {
+      "name": "Зелений охоронець",
+      "tagline": "На мертвій планеті немає економіки.",
+      "desc": "Ви бачите людство частиною природи, а не її власником. Зміна клімату та екологічний колапс для вас — головні питання століття, і вони вимагають глибоких змін у тому, як ми виробляємо, споживаємо й ухвалюємо рішення. Майбутні покоління — ваш електорат.",
+      "beliefs": ["Екологічні межі реальні й непорушні", "Нескінченне зростання несумісне зі скінченною планетою", "Глобальні проблеми потребують глобальної співпраці"],
+      "tension": "Як просити людей жертвувати сьогодні заради вигоди, якої вони можуть і не побачити?"
+    },
+    "progressive": {
+      "name": "Прогресист",
+      "tagline": "Кожна людина рівна — у гідності й перед законом.",
+      "desc": "Ви вірите, що моральний поступ реальний і ще не завершений. Ви обстоюєте громадянські свободи, рівність статей і груп, світський розум та міжнародну співпрацю. Головною перешкодою для кращого суспільства ви вважаєте успадковані упередження, а не людську природу.",
+      "beliefs": ["Дискримінацію треба активно долати", "Кожен сам визначає свою ідентичність і життя", "Права людини не знають кордонів"],
+      "tension": "Як швидко може змінюватися суспільство, щоб частина його не відчула себе покинутою й не почала опиратися?"
+    },
+    "peacemaker": {
+      "name": "Миротворець",
+      "tagline": "Насильство отруює все, що нібито розв'язує.",
+      "desc": "Ви переконані, що війна й примус спотворюють навіть ті справи, яким нібито служать. Ви обираєте дипломатію, співчуття й терпляче переконання — чи то з віри, чи з філософії, чи з досвіду. Військова сила для вас — ознака поразки, а не привід для гордості.",
+      "beliefs": ["Кожна війна — це провал політики", "Нації не повинні силою втручатися у справи інших націй", "Внутрішня стриманість — корінь зовнішнього миру"],
+      "tension": "Що робити мирному суспільству, коли на нього нападає агресор, який мирним не є?"
+    },
+    "localist": {
+      "name": "Локаліст",
+      "tagline": "Влада має бути якнайближче до людей.",
+      "desc": "Ви вважаєте, що люди найкраще врядують собою в громадах, які знають і на які можуть впливати. Далекі столиці, на вашу думку, нав'язують однакові правила дуже різним місцям. Ви підтримуєте регіональну автономію, місцеву демократію та інституції людського масштабу.",
+      "beliefs": ["Рішення слід ухвалювати на найнижчому можливому рівні", "Регіони різні — тож і закони можуть різнитися", "Малі інституції підзвітніші"],
+      "tension": "Хто захистить меншини в регіоні від його ж власної більшості?"
+    },
+    "moderate": {
+      "name": "Поміркований",
+      "tagline": "Здебільшого істина десь посередині.",
+      "desc": "Ви не довіряєте великим ідеологіям і волієте розглядати кожне питання окремо. Ви цінуєте баланс між ринком і державою, свободою і порядком, змінами і тяглістю. Компроміс для вас — не слабкість, а спосіб, у який вільні суспільства тримаються разом.",
+      "beliefs": ["Крайнощі будь-якого боку погано закінчуються", "Практичний результат важливіший за ідеологічну чистоту", "Владу треба розділяти й контролювати"],
+      "tension": "Коли золота середина — це мудрість, а коли — втеча від важкого вибору?"
+    }
+  }
+}

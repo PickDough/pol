@@ -49,6 +49,15 @@ const keys = (o: any, p = ""): string[] =>
 const enKeys = new Set(keys({ ...ui.en, profiles: {} }));
 for (const k of keys({ ...ui.uk, profiles: {} })) enKeys.delete(k);
 for (const k of enKeys) problems.push(`missing uk ui key ${k}`);
+const types = JSON.parse(fs.readFileSync(path.join(SITE, "i18n/types.json"), "utf8"));
+const figuresFile = path.join(SITE, "i18n/figures.json");
+const figures = fs.existsSync(figuresFile) ? JSON.parse(fs.readFileSync(figuresFile, "utf8")) : {};
+const names = new Set(slim.ideologies.map((i: any) => i.name));
+for (const ty of types.types) {
+  for (const l of ["en", "uk"]) if (!types[l]?.[ty.id]) problems.push(`missing ${l} type text "${ty.id}"`);
+  for (const m of ty.members) if (!names.has(m)) problems.push(`type ${ty.id}: unknown member "${m}"`);
+  for (const f of ty.figures) if (!figures[f]) console.warn(`warning: no figure entry "${f}" (type ${ty.id})`);
+}
 if (problems.length) {
   console.error(problems.join("\n"));
   process.exit(1);

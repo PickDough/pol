@@ -1,5 +1,5 @@
 {
-  "name": "polcompass",
+  "name": "pol",
   "private": true,
   "type": "module",
   "description": "Adaptive 8-axis political test (MIRT + CAT)",

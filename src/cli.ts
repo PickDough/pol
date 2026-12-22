@@ -95,7 +95,7 @@ async function runQuiz(mode: Mode) {
   };
   const debug = flag("debug");
 
-  console.log(c.bold(`\nPolitical test · ${mode} mode`) + c.dim(` · model ${model.version}`));
+  console.log(c.bold(`\n/pol/ · ${mode} mode`) + c.dim(` · model ${model.version}`));
   console.log(c.dim(`${MODES[mode].minQuestions}–${MODES[mode].maxQuestions} questions. Stops early once every axis is measured precisely enough.`));
   console.log(c.dim("Answer: 1 strongly disagree · 2 disagree · 3 neutral · 4 agree · 5 strongly agree · s skip · b back · q quit\n"));
 

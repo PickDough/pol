@@ -1,9 +1,16 @@
-# Adaptive 8-axis political test
+# /pol/ — adaptive 8-axis political test
+
+Live: https://pickdough.github.io/pol/
 
 Adaptive political test: each next question is chosen from your previous answers. It uses MIRT + CAT (multidimensional item response theory + computerized adaptive testing).
 Requires Node ≥ 23.6 (runs TypeScript directly). No dependencies.
 
 ## Take the test
+
+**Web:** https://pickdough.github.io/pol/ (English / Ukrainian). Keyboard-driven: `?` shows all keys, `:` opens the command line.
+Run locally: `node scripts/build-site.ts && python3 -m http.server 8080 -d site`.
+
+**CLI:**
 
 ```sh
 node src/cli.ts fast      # 16–24 questions

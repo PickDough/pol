@@ -4,7 +4,7 @@ import { MODES, Session, scoreAxes } from "./core/engine.js";
 import { phi } from "./core/linalg.js";
 import { radar, typeMap } from "./charts.js";
 import { renderCard } from "./sharecard.js";
-import { definingTraits, intensity, rankTypes, typeCentroids } from "./types.js";
+import { definingTraits, intensity, rankTypes, typeCentroids, variantAxes } from "./types.js";
 
 const BRAND = "/pol/";
 const STORE_KEY = "eightaxes.session.v1";
@@ -459,6 +459,14 @@ function figure(id) {
     </figure>`;
 }
 
+/** Axes where the person departs from their type, as display strings. */
+function variantText(fit) {
+  return variantAxes(fit).map((v) => {
+    const ax = t().axes[AXES[v.axis].key];
+    return fmt(t().variantItem, { pole: v.delta > 0 ? ax.pos : ax.neg });
+  });
+}
+
 function viewReport(post, mode, own) {
   const ranked = rankTypes(post.theta, CENTROIDS);
   const top = ranked[0];
@@ -486,6 +494,7 @@ function viewReport(post, mode, own) {
             <dt>${esc(t().matchLabel)}</dt><dd>${top.match}%</dd>
             <dt>${esc(t().profileLabel)}</dt><dd>${esc(t().intensity[intensity(post.theta)])}</dd>
             <dt>${esc(t().traitsLabel)}</dt><dd>${traitText || "—"}</dd>
+            <dt>${esc(t().variantLabel)}</dt><dd>${esc(variantText(top).join(" · ") || t().variantNone)}</dd>
             <dt>${esc(t().modeLabel)}</dt><dd>${esc(t().modes[mode].name)}${own ? ` · ${esc(fmt(t().answered, { n: s.answeredCount }))}` : ""}</dd>
           </dl>
         </div>
@@ -562,7 +571,7 @@ function shareCard(post, mode) {
     theta: post.theta,
     typeTheta: top.centroid,
     axisPos: axesT.map((a) => a.pos),
-    footer: `${t().matchLabel} ${top.match}% · ${t().modes[mode].name}`,
+    footer: [`${t().matchLabel} ${top.match}%`, ...variantText(top), t().modes[mode].name].join(" · "),
     url: (location.host + location.pathname).replace(/\/$/, "") + "/",
   });
 }

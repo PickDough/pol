@@ -32,7 +32,7 @@ Ecology (Growth ↔ Ecology) · Religion (Religious ↔ Secular) · Military (Mi
 | Stage 1: synthetic validation | `node src/sim/run-synthetic.ts` | `data/reports/synthetic.json` |
 | Stage 2: LLM persona answers (~$1.50) | `node src/agents/run-agents.ts` | `data/agents/raw/` (resumable) |
 | Train on agent answers | `node src/train/train-agents.ts` | `models/latest.json`, `data/reports/agents.md` |
-| Tests | `node --test src/` | |
+| Tests | `node --test "src/**/*.test.ts"` | |
 
 ## Layout
 ```

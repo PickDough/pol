@@ -9,7 +9,7 @@
     "sim": "node src/sim/run-synthetic.ts",
     "agents": "node src/agents/run-agents.ts",
     "train": "node src/train/train-agents.ts",
-    "test": "node --test src/",
+    "test": "node --test \"src/**/*.test.ts\"",
     "site": "node scripts/build-site.ts",
     "serve": "python3 -m http.server 8080 -d site"
   },

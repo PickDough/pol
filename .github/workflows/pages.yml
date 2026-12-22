@@ -28,7 +28,7 @@ jobs:
       - name: Build site (core engine + model)
         run: node scripts/build-site.ts
       - name: Run tests
-        run: node --test src/
+        run: node --test "src/**/*.test.ts"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

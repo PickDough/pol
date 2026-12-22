@@ -4,7 +4,7 @@ import { MODES, Session, scoreAxes } from "./core/engine.js";
 import { phi } from "./core/linalg.js";
 import { radar, typeMap } from "./charts.js";
 import { renderCard } from "./sharecard.js";
-import { definingTraits, intensity, rankTypes, typeCentroids, variantAxes } from "./types.js";
+import { definingTraits, intensity, leanLevel, rankTypes, typeCentroids, variantAxes } from "./types.js";
 
 const BRAND = "/pol/";
 const STORE_KEY = "eightaxes.session.v1";
@@ -152,7 +152,7 @@ const actions = {
     if (!cur) return;
     say(t().pngWorking);
     const blob = await shareCard(cur.post, cur.mode);
-    const file = new File([blob], `pol-${typeText(rankTypes(cur.post.theta, CENTROIDS)[0].id).name.replace(/\W+/g, "-").toLowerCase()}.png`, { type: "image/png" });
+    const file = new File([blob], `pol-${rankTypes(cur.post.theta, CENTROIDS)[0].id}.png`, { type: "image/png" });
     if (navigator.canShare?.({ files: [file] }) && matchMedia("(pointer: coarse)").matches) {
       try {
         await navigator.share({ files: [file], title: BRAND });
@@ -415,8 +415,12 @@ function viewQuiz() {
 
 function axisLean(i, theta) {
   const ax = t().axes[AXES[i].key];
-  const pct = 100 * phi(theta);
-  return Math.abs(pct - 50) < 5 ? t().centre : fmt(t().leanTo, { pole: pct >= 50 ? ax.pos : ax.neg, pct: Math.round(pct >= 50 ? pct : 100 - pct) });
+  return leanText(leanLevel(theta), theta > 0 ? ax.pos : ax.neg);
+}
+
+/** "Centre" / "Slightly X" / "X" / "Strongly X" — words, not percentiles, which read as agreement strength. */
+function leanText(level, pole) {
+  return [t().centre, fmt(t().slightly, { pole }), pole, fmt(t().strongly, { pole })][level];
 }
 
 /** Text-cell bar: ─ track, ━ 90% band, ● estimate, ┼ centre. */
@@ -434,7 +438,8 @@ function textBar(r, cells) {
 }
 
 function axisTable(results) {
-  const cells = window.innerWidth < 640 ? 25 : window.innerWidth < 900 ? 21 : 31;
+  const w = window.innerWidth;
+  const cells = w < 640 ? 25 : w < 820 ? 61 : w < 1000 ? 21 : 31; // 640-819: stacked rows, bar spans full width
   return `<div class="axes">${results
     .map((r, i) => {
       const ax = t().axes[r.key];
@@ -478,7 +483,7 @@ function viewReport(post, mode, own) {
     .map((x) => {
       const ax = t().axes[AXES[x.axis].key];
       const pole = x.theta > 0 ? ax.pos : ax.neg;
-      return `<span class="${x.theta > 0 ? "pos" : "neg"}">${esc(Math.abs(x.theta) > 1.2 ? fmt(t().strongly, { pole }) : pole)}</span>`;
+      return `<span class="${x.theta > 0 ? "pos" : "neg"}">${esc(leanText(Math.max(2, leanLevel(x.theta)), pole))}</span>`;
     })
     .join('<span class="dim"> · </span>');
 
@@ -564,7 +569,7 @@ function shareCard(post, mode) {
     traits: definingTraits(post.theta).map((x) => {
       const ax = axesT[x.axis];
       const pole = x.theta > 0 ? ax.pos : ax.neg;
-      return { text: Math.abs(x.theta) > 1.2 ? fmt(t().strongly, { pole }) : pole, sign: Math.sign(x.theta) };
+      return { text: leanText(Math.max(2, leanLevel(x.theta)), pole), sign: Math.sign(x.theta) };
     }),
     axes: axesT.map((ax, i) => ({ name: ax.name, lean: axisLean(i, post.theta[i]) })),
     results,

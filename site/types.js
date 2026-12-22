@@ -61,3 +61,9 @@ export function definingTraits(theta, n = 3) {
     .slice(0, n)
     .filter((x) => Math.abs(x.theta) > 0.3);
 }
+
+/** Strength of a lean from theta (population percentile): 0 centre (<55%), 1 slight (<70%), 2 clear (<85%), 3 strong. */
+export function leanLevel(theta) {
+  const z = Math.abs(theta);
+  return z < 0.126 ? 0 : z < 0.524 ? 1 : z < 1.036 ? 2 : 3;
+}

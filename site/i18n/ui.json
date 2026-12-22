@@ -80,8 +80,8 @@
       },
       "military": {
         "name": "Military",
-        "neg": "Militarist",
-        "pos": "Pacifist"
+        "neg": "Hawk",
+        "pos": "Dove"
       },
       "structure": {
         "name": "Structure",
@@ -98,6 +98,7 @@
     ],
     "matchPct": "{pct}% match",
     "strongly": "Strongly {pole}",
+    "slightly": "Slightly {pole}",
     "you": "You",
     "typeAverage": "typical: {type}",
     "aboutType": "About this type",
@@ -244,8 +245,8 @@
       },
       "military": {
         "name": "Армія",
-        "neg": "Мілітаризм",
-        "pos": "Пацифізм"
+        "neg": "Яструб",
+        "pos": "Голуб"
       },
       "structure": {
         "name": "Устрій",
@@ -303,6 +304,7 @@
     ],
     "matchPct": "Збіг {pct}%",
     "strongly": "Виразно: {pole}",
+    "slightly": "Злегка: {pole}",
     "you": "Ви",
     "typeAverage": "типовий: {type}",
     "aboutType": "Про цей тип",

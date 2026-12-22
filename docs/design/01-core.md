@@ -63,7 +63,7 @@ LLM agents are a debugging tool, not ground truth. LLMs show a measured left lea
 | 4 | Global | National sovereignty ↔ International integration |
 | 5 | Ecology | Growth first ↔ Environment first |
 | 6 | Religion | Religious role in public life ↔ Secular |
-| 7 | Military | Militarist ↔ Pacifist (replaced "Change": no general open-source items) |
+| 7 | Military | Hawk ↔ Dove (was Militarist ↔ Pacifist) (replaced "Change": no general open-source items) |
 | 8 | Structure | Centralized ↔ Decentralized / local |
 
 Risk: axes 2 and 8, and axes 3 and 6, may correlate strongly. Stage 2 and stage 3 data will show whether they are separate in practice.

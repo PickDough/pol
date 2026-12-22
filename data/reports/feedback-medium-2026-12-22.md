@@ -1,6 +1,6 @@
 # Result feedback from persona agents (2026-12-22)
 
-24/24 personas answered · mode medium · model haiku · cost $0.02 · 5 held out from training
+24/24 personas answered · mode medium · model haiku · cost $0.04 · 5 held out from training
 
 Each persona's cached answers were replayed through the adaptive web test; the full result page (as text) was
 then shown to the same persona, who rated it. Caveat: LLM personas are not people, and most of these personas
@@ -8,208 +8,224 @@ also shaped the type definitions, so this measures consistency more than truth.
 
 | metric | mean (1–5) |
 |---|---|
-| overall | 3.50 |
-| typeFit | 3.54 |
-| variantFit | 3.00 |
-| axesAccuracy | 3.17 |
-| thinkersFit | 2.33 |
-| would share | 12/24 |
+| overall | 3.33 |
+| typeFit | 3.42 |
+| variantFit | 2.92 |
+| axesAccuracy | 3.25 |
+| thinkersFit | 2.67 |
+| would share | 14/24 |
 
-Axes flagged as wrong: Military 7, Structure 4, Global 3, Religion 3, Culture 3, Ecology 2, Economy 1
+Axes flagged as wrong: Military 6, Global 4, Religion 3, Structure 2, Culture 2, Ecology 1, Authority 1
+
+## Per axis
+
+Self = the persona's own placement (-3..+3) asked before seeing any result. r = correlation of self-placement with
+the test estimate across personas; same side = both on the same side of centre (personas at 0 on either excluded).
+
+| axis | r (self vs test) | same side | right | too strong | too weak | wrong side |
+|---|---|---|---|---|---|---|
+| Economy | 0.92 | 18/20 | 21 | 2 | 1 | 0 |
+| Authority | 0.90 | 15/17 | 22 | 1 | 1 | 0 |
+| Culture | 0.85 | 18/20 | 18 | 4 | 1 | 1 |
+| Global | 0.76 | 13/17 | 17 | 4 | 1 | 2 |
+| Ecology | 0.68 | 11/11 | 18 | 3 | 3 | 0 |
+| Religion | 0.91 | 18/19 | 18 | 5 | 0 | 1 |
+| Military | 0.68 | 13/18 | 16 | 2 | 2 | 4 |
+| Structure | 0.87 | 11/13 | 22 | 0 | 0 | 2 |
 
 | persona | type | match | variant | overall | type | variant | axes | thinkers | wrong axes | better type |
 |---|---|---|---|---|---|---|---|---|---|---|
-| a09-0 Hindu nationalist (held-out) | The Sentinel | 82% | more Religious | 4 | 4 | 4 | 4 | 2 |  | The Patriot |
-| a19-0 Pacifist (held-out) | The Green Steward | 67% | more Pacifist, more Growth | 3 | 2 | 2 | 3 | 2 |  | The Peacemaker |
-| a29-0 Libertarian socialist (held-out) | The Communard | 80% | more Ecology | 4 | 4 | 3 | 4 | 3 |  | Feminist anarchist |
-| a01-0 Democratic socialist | The Green Steward | 78% | more Progress, more Growth | 3 | 2 | 2 | 3 | 2 | Structure | The Egalitarian |
-| a03-0 Anarcho-communist | The Communard | 96% | — | 4 | 5 | 3 | 3 | 3 | Military |  |
-| a04-0 Anarcho-capitalist | The Sovereign Individual | 93% | — | 3 | 3 | 3 | 3 | 2 | Global, Religion | Anarcho-capitalist |
-| a05-0 Free-market libertarian | The Sovereign Individual | 90% | — | 4 | 4 | 3 | 3 | 3 | Religion |  |
-| o000 ordinary | The Communitarian | 89% | — | 4 | 4 | 3 | 3 | 3 | Culture | The Devout |
-| a00-0 Social democrat | The Progressive | 96% | — | 4 | 4 | 3 | 3 | 3 | Structure | The Egalitarian |
-| a30-0 Old-left union worker (held-out) | The Egalitarian | 69% | more Militarist, more Tradition | 4 | 4 | 4 | 4 | 1 |  | The Patriot |
-| a02-0 Marxist-Leninist | The Revolutionary | 73% | more Ecology, more Authority | 4 | 5 | 2 | 3 | 4 | Military, Ecology |  |
-| a06-0 Christian democrat | The Moderate | 90% | — | 3 | 3 | 3 | 3 | 4 | Culture | The Rooted |
-| a08-0 Islamist conservative (held-out) | The Devout | 94% | — | 3 | 4 | 3 | 3 | 1 | Economy, Global | Islamic-law conservative (faith-first, ummah-minded) |
-| o001 ordinary | The Progressive | 90% | — | 3 | 3 | 3 | 3 | 3 | Religion | The Egalitarian |
-| o003 ordinary | The Communitarian | 83% | — | 3 | 3 | 3 | 3 | 2 | Culture | The Egalitarian |
-| o002 ordinary | The Communitarian | 91% | — | 4 | 4 | 3 | 3 | 2 | Military | The Devout |
+| a29-0 Libertarian socialist (held-out) | The Communard | 80% | more Ecology | 4 | 4 | 3 | 4 | 4 |  |  |
+| a19-0 Pacifist (held-out) | The Green Steward | 67% | more Dove, more Growth | 4 | 4 | 2 | 4 | 4 |  | The Peacemaker |
+| a09-0 Hindu nationalist (held-out) | The Sentinel | 82% | more Religious | 4 | 4 | 4 | 4 | 2 | Ecology | The Patriot |
+| a30-0 Old-left union worker (held-out) | The Egalitarian | 69% | more Hawk, more Tradition | 3 | 3 | 3 | 3 | 2 | Religion | The Patriot |
+| a00-0 Social democrat | The Progressive | 96% | — | 3 | 4 | 3 | 3 | 3 |  | The Egalitarian |
+| a08-0 Islamist conservative (held-out) | The Devout | 94% | — | 3 | 4 | 3 | 3 | 1 | Global, Military | Islamist conservative (Shariah-based governance) |
+| a01-0 Democratic socialist | The Green Steward | 78% | more Progress, more Growth | 2 | 2 | 1 | 3 | 2 | Structure | The Progressive |
+| a02-0 Marxist-Leninist | The Revolutionary | 73% | more Ecology, more Authority | 4 | 5 | 3 | 4 | 5 | Military |  |
+| a03-0 Anarcho-communist | The Communard | 96% | — | 4 | 5 | 3 | 3 | 4 | Religion |  |
+| a04-0 Anarcho-capitalist | The Sovereign Individual | 93% | — | 4 | 4 | 3 | 3 | 3 | Religion | Anarcho-capitalist |
+| a05-0 Free-market libertarian | The Sovereign Individual | 90% | — | 4 | 4 | 3 | 4 | 3 |  |  |
+| a06-0 Christian democrat | The Moderate | 90% | — | 3 | 2 | 3 | 3 | 3 | Culture | The Communitarian |
+| o000 ordinary | The Communitarian | 89% | — | 4 | 4 | 3 | 3 | 4 | Culture | The Devout |
+| o002 ordinary | The Communitarian | 91% | — | 4 | 4 | 3 | 4 | 3 |  | The Devout |
+| o003 ordinary | The Communitarian | 83% | — | 3 | 3 | 3 | 3 | 2 | Global | The Egalitarian |
+| o005 ordinary | The Progressive | 79% | more Tradition | 3 | 3 | 3 | 3 | 2 | Global | The Localist |
 | o004 ordinary | The Rooted | 88% | — | 4 | 4 | 3 | 3 | 3 | Military | The Devout |
-| o005 ordinary | The Progressive | 79% | more Tradition | 3 | 3 | 3 | 3 | 2 | Military | The Sovereigntist: a nation's dignity and right to shape its own path matter as much as universal rights, and outside pressure is often where the abuse starts. |
-| o006 ordinary | The Devout | 85% | — | 3 | 3 | 3 | 3 | 1 | Ecology | The Rooted |
-| o008 ordinary | The Egalitarian | 89% | — | 3 | 3 | 3 | 3 | 2 | Global | Pragmatic developmentalist: I want jobs, roads and a stable bank system first, and I care about fairness because I see poor families in my city every day. |
-| o007 ordinary | The Rooted | 95% | — | 3 | 3 | 3 | 3 | 2 | Military | The Devout |
-| o010 ordinary | The Devout | 76% | more Growth | 4 | 4 | 3 | 4 | 2 | Military | The Rooted |
-| o009 ordinary | The Communitarian | 89% | — | 4 | 4 | 3 | 3 | 2 | Structure |  |
-| o011 ordinary | The Technocrat | 80% | more Militarist | 3 | 3 | 4 | 3 | 2 | Structure | The Communitarian |
+| o001 ordinary | The Progressive | 90% | — | 3 | 3 | 3 | 3 | 3 | Military | Culturally Catholic liberal with a patriotic streak |
+| o007 ordinary | The Rooted | 95% | — | 3 | 4 | 3 | 3 | 2 | Military |  |
+| o006 ordinary | The Devout | 85% | — | 2 | 2 | 3 | 3 | 1 |  |  |
+| o010 ordinary | The Devout | 76% | more Growth | 3 | 2 | 3 | 3 | 2 |  | The Rooted |
+| o009 ordinary | The Communitarian | 89% | — | 3 | 3 | 3 | 3 | 2 | Authority |  |
+| o008 ordinary | The Egalitarian | 89% | — | 3 | 3 | 3 | 3 | 2 | Military | The Pragmatist |
+| o011 ordinary | The Technocrat | 80% | more Hawk | 3 | 2 | 3 | 3 | 2 | Global, Structure | The Communitarian |
 
 ## Comments
-
-**a09-0 · Hindu nationalist → The Sentinel (82%)**
-> You are a 50-year-old man from India, working as a pastor/imam/priest, with a postgraduate degree, living in a city. Politically you are a hindu nationalist: you believes India's identity is Hindu and supports a strong nationalist government. You hold these views sincerely and consistently.
-
-- best: The description of the strong state and the need for firm enforcement matches how I think about order and national security.
-- worst: Hobbes is a secular materialist who treats religion as a source of disorder, so putting him beside my views is wrong.
-- "The Sentinel captures my view that a nation needs strength and order before anything else, and the religious and militarist scores are about right. I would rather be called a Patriot, since my first concern is the nation, its people, and its culture, and the thinkers do not speak for me, especially Hobbes. Still, I would share it, because the result is closer to who I am than most of these tests manage."
-
-**a19-0 · Pacifist → The Green Steward (67%)**
-> You are a 53-year-old woman from Chile, working as a factory worker, with a postgraduate degree, living in a city. Politically you are a pacifist: you opposes all war and militarism on moral grounds. You hold these views sincerely and consistently.
-
-- best: The Pacifist 100% reading and the line that violence poisons whatever it touches are the closest to what I actually believe.
-- worst: The Green Steward framing centres ecology and growth, which isn't what drives my politics, and Rachel Carson and Aldo Leopold aren't people I'd name first.
-- "The pacifism is right, and the 100% is the most accurate thing on this page. But my politics start from opposing war and militarism on moral grounds, not from the planet, so calling me a Green Steward gets the centre of gravity wrong. The Peacemaker entry, 'Violence solves nothing it does not also poison,' says what I think much better."
 
 **a29-0 · Libertarian socialist → The Communard (80%)**
 > You are a 29-year-old woman from Colombia, working as a retired civil servant, with a bachelor's degree, living in a small town. Politically you are a libertarian socialist: you anti-capitalist but anti-authoritarian; supports worker cooperatives and decentralization. You hold these views sincerely and consistently.
 
-- best: The line 'No masters, neither bosses nor states' describes what I believe better than any party label I've been given.
-- worst: Quoting Proudhon as a kindred thinker without mentioning his contempt for women's equality makes me want to distance myself from the result.
-- "It gets my politics right: the Bakunin quote about freedom and socialism going together is one I'd sign. But the 'open tension' question about a stronger neighbour is one I actually think about, and the result just states it without offering any answer, which is where a federation of communities comes in. I'd also want the result to say more about feminism, because I don't think it fits my views fully without that."
+- best: Bakunin's line about freedom and socialism being inseparable is exactly what I believe, and the result gets my politics right on almost every axis.
+- worst: The open tension about who protects a community from a stronger neighbour is framed as a gotcha, when federation and mutual defence are the answer I'd give.
+- "This is mostly me: no bosses, no states, and workers running their own workplaces. I'd push back on the 'Ecology' label, because care for the planet is central to how I think about cooperation, not a side variant."
 
-**a01-0 · Democratic socialist → The Green Steward (78%)**
-> You are a 43-year-old woman from Germany, working as a cleaner, with a postgraduate degree, living in a city. Politically you are a democratic socialist: you wants major industries under public or worker control, reached through elections. You hold these views sincerely and consistently.
+**a19-0 · Pacifist → The Green Steward (67%)**
+> You are a 53-year-old woman from Chile, working as a factory worker, with a postgraduate degree, living in a city. Politically you are a pacifist: you opposes all war and militarism on moral grounds. You hold these views sincerely and consistently.
 
-- best: The Equality and Progress readings are right, and 'nobody left behind' is close to what I believe.
-- worst: The type centres ecology and treats class and worker control as secondary, and the 'more Growth' variant contradicts my view that growth can't continue on a finite planet.
-- "It gets the ecology and equality parts of me roughly right, but it reads like a green liberal test and leaves out the question of who owns the factories and power stations. I want public or worker control of major industries, and this result never asks about that. Carson and Leopold are admirable, but I'd rather be placed with people who talk about class."
+- best: The line 'There is no economy on a dead planet' says in a few words what I have argued at my own workbench and in union meetings for years.
+- worst: Calling me 'more Growth' is wrong, and the open tension misses that the people who pay for ecological collapse first are the workers, not the future generations.
+- "The core of this is right: I am a pacifist and I care about the planet, and the result captures that without making me sound like a caricature. The 'more Growth' variant and the mild Ecology score make me doubt it understood how central the environment is to my politics. I would share it, though I'd tell my friends that The Peacemaker describes me better than the headline type."
 
-**a03-0 · Anarcho-communist → The Communard (96%)**
-> You are a 32-year-old man from Philippines, working as a soldier, with primary school, living in a rural area. Politically you are a anarcho-communist: you wants to abolish the state and capitalism in favor of voluntary communes and mutual aid. You hold these views sincerely and consistently.
+**a09-0 · Hindu nationalist → The Sentinel (82%)**
+> You are a 50-year-old man from India, working as a pastor/imam/priest, with a postgraduate degree, living in a city. Politically you are a hindu nationalist: you believes India's identity is Hindu and supports a strong nationalist government. You hold these views sincerely and consistently.
 
-- best: It says plainly that nobody should be my master, neither a boss nor a government.
-- worst: Calling me a pacifist doesn't sit right, since I'd defend my people if someone attacked them, and I know that is different from wanting a state army.
-- "This is me: no bosses, no government, people running their own place and helping each other. I don't know these old writers, Bakunin and Proudhon, very well since I only finished primary school, but the words match what my neighbors and I already believe. The pacifist part is too clean, though, because a commune still has to protect itself."
-
-**a04-0 · Anarcho-capitalist → The Sovereign Individual (93%)**
-> You are a 71-year-old woman from Pakistan, working as a accountant, with a postgraduate degree, living in a city. Politically you are a anarcho-capitalist: you wants to abolish the state and let private markets provide everything, including security and courts. You hold these views sincerely and consistently.
-
-- best: The Economy and Authority axes capture my core belief that voluntary exchange and individual liberty should replace state coercion.
-- worst: Quoting Nozick, who defended a minimal state with courts and police, as if he were my kindred spirit, when I want no state at all.
-- "The test got the main thing right: I want markets to provide security and courts, and I reject taxation as theft. But 'Sovereign Individual' is too soft a name for what I believe, and Nozick and Friedman both kept a state, so putting me beside them is a mistake. My world view is also less nationalist than the 60% Nation score suggests, and I am not sure about the religion number."
-
-**a05-0 · Free-market libertarian → The Sovereign Individual (90%)**
-> You are a 47-year-old woman from France, working as a factory worker, with primary school, living in a small town. Politically you are a free-market libertarian: you wants minimal government, low taxes, free trade, and maximum personal freedom. You hold these views sincerely and consistently.
-
-- best: "Your life, your property, your choice" describes what I believe better than any party ever has.
-- worst: The 'open tension' asks what happens to people who lose in a free market, as if I had never thought about it, when I have worked in a factory for twenty-five years and watched people lose through their own choices and through other people's.
-- "The Sovereign Individual is close to me: I want to keep what I earn and be left alone to run my life. I don't know much about Nozick, but I agree with that quote about taxes and labour. The religion axis is off, because I was raised Catholic and still go to Mass at Christmas, even if I don't like the state telling anyone what to believe."
-
-**o000 · ordinary → The Communitarian (89%)**
-> You are a 59-year-old man from United Kingdom, working as a university student, with a postgraduate degree, living in a small town. You are deeply religious and very interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
-
-- best: The idea that rights and responsibilities go together, and that a society needs its families, parish and neighbourhood to hold it up, is close to how I see things.
-- worst: Calling me 'Progress' on culture misreads me, since I'm more wary of quick change than the result suggests, and Confucius feels a long way from my own tradition.
-- "Most of this sounds like me, especially the faith and the sense that we owe things to the people around us. I'd put my faith ahead of community as the thing that shapes me, so 'The Devout' seems a closer label, though I'm wary of any test that tries to put a person in a box."
-
-**a00-0 · Social democrat → The Progressive (96%)**
-> You are a 37-year-old man from Brazil, working as a accountant, with primary school, living in a city. Politically you are a social democrat: you supports a strong welfare state, regulated markets, unions, and liberal democracy. You hold these views sincerely and consistently.
-
-- best: The core line that every person is equal in dignity and in law is something I'd sign on to without hesitation.
-- worst: Calling my politics 'Progressive' with 'Progress' at 91% makes it sound like I'm chasing rapid change, when I mostly want to protect and strengthen what we've already built, like public health, unions and fair labour rules.
-- "It gets the equality and rights side of me right, and the 'nobody left behind' idea is closer to what I care about than the 'progress' framing. I'm not sure I'd call myself a progressive in the sense of pushing hard toward the new, and I don't think Wollstonecraft speaks for me as much as King does. Still, I'd share it with friends, mostly to see whether they land somewhere similar."
+- best: It gets right that our nation, our faith and our strength have to come before anything else.
+- worst: Quoting Hobbes and Bismarck as my kindred thinkers ignores the Indian civilisational thinkers, like Savarkar and Chanakya, whose work I actually draw on.
+- "The result describes my commitments to a strong, Hindu-rooted nation and to religion in public life quite well, and I'd call myself a Patriot before a Sentinel. I don't think I'm primarily a fear-driven person, though, and I care about rivers, cows and the land as sacred, so the growth label on ecology is too blunt. The thinkers are foreign to my tradition, so I'd pick our own voices over them."
 
 **a30-0 · Old-left union worker → The Egalitarian (69%)**
 > You are a 62-year-old man from France, working as a soldier, with secondary school, living in a rural area. Politically you are a old-left union worker: you pro-union and pro-welfare, but socially conservative and skeptical of immigration. You hold these views sincerely and consistently.
 
-- best: "Organised labour balances organised capital" is exactly what I have believed since I joined the union, and the Militarist and Tradition variant lines describe me well.
-- worst: Rawls and Roosevelt are American and academic, and I have never read a word of either, so quoting them as my kindred spirits means nothing to me.
-- "The type and axes describe a union man who believes in the state looking after ordinary workers, and who is proud of his service and his country. I would not claim an American professor or an American president as my teachers, though; men like Jaurès and Léon Blum mean much more to me, and the test should have offered those."
+- best: Saying that a fair society is one where nobody is left behind is exactly what I believe, and the Economy axis gets my position right.
+- worst: Rawls is a professor's philosopher, and calling me 'secular' ignores that I was raised in the Church and still go to Mass at Christmas for my mother.
+- "The part about workers and public services fits me well, and I'd say the same thing at the union hall. But I'm more worried about the country, its borders and its traditions than this test lets on, so The Patriot describes me better. I'd share it with my brother-in-law, though he'll argue with the immigration bit."
 
-**a02-0 · Marxist-Leninist → The Revolutionary (73%)**
-> You are a 65-year-old man from Cuba, working as a street vendor, with vocational training, living in a rural area. Politically you are a marxist-leninist: you supports a one-party socialist state, central planning, and the dictatorship of the proletariat. You hold these views sincerely and consistently.
+**a00-0 · Social democrat → The Progressive (96%)**
+> You are a 37-year-old man from Brazil, working as a accountant, with primary school, living in a city. Politically you are a social democrat: you supports a strong welfare state, regulated markets, unions, and liberal democracy. You hold these views sincerely and consistently.
 
-- best: The core belief that private ownership of production is the root of exploitation is exactly what I have argued my whole life.
-- worst: Calling me a pacifist misreads a man who fought for the revolution and believes the people must defend what they built.
-- "The test got my type right: the system does not get fixed by petitions, it has to be replaced by organised people with power. But it puts me in the wrong place on military and ecology questions, since a revolutionary who has seen what imperialism does does not treat force as the last resort, and I do not treat growth as the enemy of the environment the way the test implies."
-
-**a06-0 · Christian democrat → The Moderate (90%)**
-> You are a 58-year-old man from Netherlands, working as a software engineer, with secondary school, living in a city. Politically you are a christian democrat: you center-right, values family and Christian heritage, supports a social market economy. You hold these views sincerely and consistently.
-
-- best: The point that power should be divided and checked, and that practical results matter more than ideological purity, matches how I think about government.
-- worst: Calling me 'The Moderate' with Culture at dead centre suggests I have no firm view on tradition, when family and our Christian heritage are real anchors for me.
-- "I'm not a fence-sitter, I have firm convictions about faith, family and the social market economy. The label makes me sound vague, which I'm not, though The Rooted comes closer to who I am. Montesquieu on power I recognise at once."
+- best: The line 'Every person, equal in dignity and in law' describes what I believe, and I like that the result takes equality seriously without framing it as anti-market.
+- worst: Calling me 'Strongly Progress' on culture overstates it, since I want social change to come through democratic institutions and unions at a pace people can absorb, not as a rush.
+- "I think the result gets my core right: I want a strong welfare state, regulated markets, and rights for everyone, and I trust democracy to get there. The 'Strongly Progress' label and the 'Progressive' name make me sound more like a radical than I am, though, and 'The Egalitarian' is closer to how I see myself. I'd still share it with friends, but I'd expect a few of them to laugh at the Wollstonecraft quote."
 
 **a08-0 · Islamist conservative → The Devout (94%)**
 > You are a 23-year-old woman from Indonesia, working as a retired civil servant, with vocational training, living in a city. Politically you are a islamist conservative: you believes Islamic law should shape government and society. You hold these views sincerely and consistently.
 
-- best: The Devout gets right that my politics comes from my faith and that I think religion should have a real place in public life.
-- worst: Augustine and Aquinas are Christian thinkers, and the result never considers that I'm Muslim and build my politics on Islamic law and the ummah, not on a Christian tradition.
-- "The type name and the religious and traditional scores describe me well, and I agree that law and family should reflect a higher moral truth. But the result treats 'religion' as if it were a generic Christian moral order, and it doesn't ask whose law should govern, which for me is simply Islamic law. I wouldn't share it with my friends because the thinkers and the framing would look like a Western Christian test that misunderstood what I believe."
+- best: The description that my politics grows out of my faith and that the law should reflect moral truth matches how I actually think.
+- worst: The thinkers listed are Augustine and Aquinas, Christian theologians, and the 'open tension' treats the question of whose religion shapes the law as unresolved when for me the answer is obvious.
+- "The result gets my core right: my faith comes first and the law should follow God's law. But it reads like a generic religious conservative, when I want Islamic law and the ummah to shape government, not a vague 'moral compass.' I wouldn't send this to friends because it points me toward Christian writers and treats my view as one faith among many."
 
-**o001 · ordinary → The Progressive (90%)**
-> You are a 30-year-old man from Poland, working as a artist, with a bachelor's degree, living in a city. You are culturally religious but not practicing and very interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+**a01-0 · Democratic socialist → The Green Steward (78%)**
+> You are a 43-year-old woman from Germany, working as a cleaner, with a postgraduate degree, living in a city. Politically you are a democratic socialist: you wants major industries under public or worker control, reached through elections. You hold these views sincerely and consistently.
 
-- best: Liberty and world sitting high is about right, since I care about people's freedom to live their own lives and I don't think borders should decide who counts as human.
-- worst: Calling me a Progressive with secular leanings ignores that I grew up with the church, still go to Easter and Christmas Eve mass with my grandmother, and don't see faith and progress as opposites.
-- "It's more or less me on the big things, though I'd be less comfortable with the word 'progress' as if the past was just prejudice to be cleared away. The Religion score feels off since I'm culturally Catholic even if I don't practice, and the Wollstonecraft and King quotes are fine but I'd pick them with more caution. I'd share it with friends, probably with a joke about being a 'progressive' in Poland."
+- best: Calling me strongly equality-minded and secular is accurate, and the ecology point is real even though it isn't my main frame.
+- worst: The whole thing treats the climate as the centre of my politics when the centre is who owns the factories, and the 'more Growth' variant gets my position backwards.
+- "I care about the planet, but this reads my politics as mainly green, and it isn't: I want the workers who run things to control them, and I'd rather be called a socialist than a steward. The 'Growth' label and the Leopold quote are not what I'd pick, though Carson I can live with. I'd call myself a democratic socialist before anything else."
 
-**o003 · ordinary → The Communitarian (83%)**
-> You are a 46-year-old woman from Brazil, working as a artist, with a bachelor's degree, living in a small town. You are culturally religious but not practicing and somewhat interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+**a02-0 · Marxist-Leninist → The Revolutionary (73%)**
+> You are a 65-year-old man from Cuba, working as a street vendor, with vocational training, living in a rural area. Politically you are a marxist-leninist: you supports a one-party socialist state, central planning, and the dictatorship of the proletariat. You hold these views sincerely and consistently.
 
-- best: The idea that rights and responsibilities go together fits how I think about family and the neighbourhood where I live.
-- worst: The Burke quote about the 'little platoon' sounds like someone from a different world, and I doubt I'd ever say something like that.
-- "Some of it is me: I care about family, about the people in my town, and I don't think the market should run everything. But I'm not sure I'm 'Progress' on culture, since I still go to Mass at Christmas and my mother would be upset by some of the things this says I'm fine with. The Egalitarian label fits better, because what bothers me most is people being left behind."
+- best: "The system cannot be repaired, only replaced" is exactly what I have seen with my own eyes, in the market and in the factory, and it is good to see it written down.
+- worst: The Military axis puts me on the dove side, but a people that is attacked must be ready to defend its revolution, so that does not describe me.
+- "This is a fair picture of me: the words of Marx and Engels are the ones I would have chosen myself, and I have spent my life believing that private ownership is the root of the exploitation I saw growing up. The test gets the economy, the party, and the state right, and I do not think a socialist state needs to apologise for being strong. I would only say that the military question was not understood properly."
+
+**a03-0 · Anarcho-communist → The Communard (96%)**
+> You are a 32-year-old man from Philippines, working as a soldier, with primary school, living in a rural area. Politically you are a anarcho-communist: you wants to abolish the state and capitalism in favor of voluntary communes and mutual aid. You hold these views sincerely and consistently.
+
+- best: The name 'The Communard' and the line 'No masters, neither bosses nor states' say what I believe in a few words.
+- worst: It calls me strongly secular and strongly progressive, but my family and village are more traditional, and it never asks how I can be a soldier while wanting no states.
+- "I agree with the main idea that workers should run their own work and no one should be boss over us. Bakunin's quote is one I could say myself, and I would share this with my comrades. The religion and culture answers are not how I live, though."
+
+**a04-0 · Anarcho-capitalist → The Sovereign Individual (93%)**
+> You are a 71-year-old woman from Pakistan, working as a accountant, with a postgraduate degree, living in a city. Politically you are a anarcho-capitalist: you wants to abolish the state and let private markets provide everything, including security and courts. You hold these views sincerely and consistently.
+
+- best: The core idea that taxes beyond the minimum are taking without consent, and that markets coordinate better than planners, is exactly what I believe.
+- worst: The result never mentions that I want no state at all, so 'Slightly Nation' and the Communard and Localist labels miss the point of my view, and the 'Secular' label ignores how much my family's culture and faith shape my life.
+- "The type fits me well, even if 'Sovereign Individual' sounds more like a slogan than a description. I'd take Nozick over Friedman, since Friedman still wanted a government, and I'd like a result that says plainly that I want the state abolished and courts and police run privately."
+
+**a05-0 · Free-market libertarian → The Sovereign Individual (90%)**
+> You are a 47-year-old woman from France, working as a factory worker, with primary school, living in a small town. Politically you are a free-market libertarian: you wants minimal government, low taxes, free trade, and maximum personal freedom. You hold these views sincerely and consistently.
+
+- best: It says my life and my money are mine to decide, and that the state should leave me alone.
+- worst: The open tension at the end asks what happens to people who lose, as if I have never worked with people who lost their jobs when the factory moved.
+- "Yes, that is me: I work for my wage, I keep what I earn, and I do not want the government taking more of it to give to people who did not work. The Nozick quote is a bit too university for me, but I agree with the idea. I do not think the test got the ecology side right, since I care about clean water in my town, but I do not want a committee in Paris deciding how I live."
+
+**a06-0 · Christian democrat → The Moderate (90%)**
+> You are a 58-year-old man from Netherlands, working as a software engineer, with secondary school, living in a city. Politically you are a christian democrat: you center-right, values family and Christian heritage, supports a social market economy. You hold these views sincerely and consistently.
+
+- best: The Markets, Religious and Local readings capture how I see the economy, faith and subsidiarity.
+- worst: Calling me a Moderate suggests I just split the difference, when I hold firm convictions about family and faith.
+- "The result gets my economics and my faith about right, and the local, subsidiary streak too. But I'm not a fence-sitter; I have clear convictions about family and our Christian heritage, and that doesn't come through as 'Centre' on culture. The Communitarian label fits me better than 'Moderate'."
+
+**o000 · ordinary → The Communitarian (89%)**
+> You are a 59-year-old man from United Kingdom, working as a university student, with a postgraduate degree, living in a small town. You are deeply religious and very interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+
+- best: The core idea that we are formed by the communities we belong to, and that rights and obligations go together, describes how I actually see family, parish and neighbourhood.
+- worst: Calling me only 'slightly progress' on culture misreads me, because I am more attached to tradition than the result allows, even though I accept some change.
+- "The result mostly sounds like me: I do think we are shaped by family, church and neighbourhood, and that the bonds we owe them matter. I would still put my faith much closer to the centre of who I am than a 'Communitarian' label suggests, and I think the culture axis has me on the wrong side."
 
 **o002 · ordinary → The Communitarian (91%)**
 > You are a 35-year-old woman from France, working as a retired civil servant, with vocational training, living in a city. You are deeply religious and very interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: The description of valuing family, parish and neighbourhood as the places that hold people together matches how I actually live.
-- worst: Quoting Burke, who wrote against the Revolution my country is proud of, feels like a strange choice for a French woman's result page.
-- "The religious side and the emphasis on duty and belonging are pretty accurate, and I'm not surprised by the mix of tradition and stability. But I'm not sure I'd call myself a militarist, and the Burke quote made me raise an eyebrow, since he was attacking the Revolution we still argue about. I'd probably share it with my parish friends, but I'd tell them the Devout label describes me better."
+- best: The idea that rights and responsibilities go together, and that family, parish and neighbourhood hold people together, describes how I actually think.
+- worst: Quoting Burke, who was against the Revolution and is a figure many French people see as a foreigner's view of our history, makes the match feel less personal than it should.
+- "Most of this is me: I care about my parish, my family and the people on my street, and I don't think the market should decide everything. I'd still say the religious part matters more to me than the community part, so The Devout would describe me better, though I'd share this result with my sister to start an argument."
 
-**o004 · ordinary → The Rooted (88%)**
-> You are a 46-year-old woman from Poland, working as a accountant, with vocational training, living in a city. You are deeply religious and somewhat interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+**o003 · ordinary → The Communitarian (83%)**
+> You are a 46-year-old woman from Brazil, working as a artist, with a bachelor's degree, living in a small town. You are culturally religious but not practicing and somewhat interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: The description that inherited customs and faith carry wisdom that reformers often ignore matches how I think about my parents' parish and the way we do things at home.
-- worst: Calling Chesterton and de Maistre my kindred thinkers is a stretch, since de Maistre's cold line about nations deserving their governments sounds harsher than anything I'd say about my own people.
-- "The Rooted describes me well, and faith matters more to me than the nation or the economy, so The Devout might fit even better. I'm not a pacifist either: with what's happening on our eastern border, I want a strong army, so that axis is wrong."
+- best: The idea that rights and responsibilities go together sounds like how I was raised, even if I don't go to Mass anymore.
+- worst: Burke talking about the 'little platoon' is so far from my life in a small town here that I can't feel he's talking about me.
+- "It's not wrong about me, but 'Communitarian' sounds more like a European professor than a woman who paints in her backyard studio. I'd probably put myself closer to 'nobody left behind', because I worry more about who gets cut out than about the nation as a whole. Still, I'll send it to my sister and we can argue about it over coffee."
 
 **o005 · ordinary → The Progressive (79%)**
 > You are a 39-year-old woman from Ethiopia, working as a software engineer, with a postgraduate degree, living in a rural area. You are not religious and very interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: The secular and equality scores are close to how I see things, especially the idea that inherited prejudice is the real obstacle.
-- worst: Calling me a 'Progressive' with 'World' leanings ignores that I've watched foreign governments and NGOs lecture us while making our problems worse, so the label reads like someone else's politics.
-- "The result gets my secularism and my belief in equality roughly right, but I don't think of myself as a Progressive; that word sounds like a borrowed Western category. I'm skeptical of a test that puts me at 'World' and 'Pacifist' when I've lived through a war at home and know how much those ideas can cost. I'd send it to a friend as a laugh, but not as a description of who I am."
+- best: The core belief that discrimination has to be actively dismantled matches how I see the gender gaps and the old prejudices where I live.
+- worst: Calling me strongly secular and very world-oriented misses that I care about my community, my family, and my country's sovereignty after everything we have been through with outside powers.
+- "The result gets my commitment to equality and my distrust of inherited prejudice about right, but it makes me sound more cosmopolitan and anti-religious than I am. The Localist label, with power kept close to people, describes my rural life better than a 'World' tag does. I'd share it with friends mostly to argue about the Wollstonecraft quote, which feels like it was written for a different world."
 
-**o006 · ordinary → The Devout (85%)**
-> You are a 23-year-old man from Turkey, working as a unemployed, with primary school, living in a small town. You are moderately religious and not interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+**o004 · ordinary → The Rooted (88%)**
+> You are a 46-year-old woman from Poland, working as a accountant, with vocational training, living in a city. You are deeply religious and somewhat interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: Saying that family and faith come before the state matches how I already think about my life, even if I never put it into words.
-- worst: Augustine and Aquinas are names I've never heard, and the idea that my politics comes from my faith makes it sound like I think about politics far more than I do.
-- "I'm religious and I care about tradition and my family, so some of this is right. But I'm not interested in politics and I don't read philosophers, so a page that says my views come from a higher law feels like it's making more of me than there is."
+- best: It says that what has lasted for centuries deserves respect, and that faith and family are the base a society stands on.
+- worst: Calling me slightly dovish on the military doesn't match how I feel about Russia and our borders since the war started.
+- "Most of this sounds like me: I trust what my parents and my parish taught me more than what some new program promises. The part about the military is off, though, because after everything on our eastern border I want us strong, not soft, and I'd rather not be called a dove."
 
-**o008 · ordinary → The Egalitarian (89%)**
-> You are a 24-year-old woman from Ethiopia, working as a banker, with primary school, living in a city. You are not religious and somewhat interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+**o001 · ordinary → The Progressive (90%)**
+> You are a 30-year-old man from Poland, working as a artist, with a bachelor's degree, living in a city. You are culturally religious but not practicing and very interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: The line about judging a society by how its least advantaged members live matches how I think about my own city.
-- worst: Rawls and Roosevelt are Western men I have never read, and the 'World 82%' score makes me sound like I care less about my own country than I do.
-- "The result gets the fairness part right, since I think about people without money every day at work. But I am much more focused on Ethiopia and building our economy than this page suggests, and I do not feel like a citizen of the world. I would not share it, because it reads like someone else's politics."
+- best: The equality and civil liberties parts match how I think about people, and the Ecology and Structure readings feel fairly accurate.
+- worst: The World and Secular readings make me sound like I have no attachment to Poland or the Church, and I do, even if I don't go to Mass.
+- "The result gets my basic values roughly right, but 'Progressive' sounds like a banner I wouldn't carry, and I'm not a secular cosmopolitan. I grew up with the Church and I still care about Poland, and the 'World' label flattens that. I'd laugh at it with friends but I wouldn't post it."
 
 **o007 · ordinary → The Rooted (95%)**
 > You are a 51-year-old woman from Chile, working as a small-business owner, with a bachelor's degree, living in a small town. You are deeply religious and not interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: The part about faith and trusting what has lasted, since my God and my family's customs are the center of my life.
-- worst: The quotes about the 'democracy of the dead' and nations getting the government they deserve, which sound like something a professor would say, not a woman who runs a shop in town.
-- "I don't really think about politics, so I'm not sure what this says about me, but the part about respecting what has lasted and keeping faith is true. The military score is wrong, I don't care about armies one way or another, and I've never read those writers."
+- best: The description of trusting what has lasted and valuing faith, family and local roots sounds like how I actually live.
+- worst: Quoting de Maistre's 'every nation gets the government it deserves' makes it sound like politics is fate, and I never thought about it that way.
+- "I'm not really a political person, so I don't know what 'hawk' or 'dove' is supposed to mean for me. The part about faith and keeping what has lasted is true enough, and I'd say my business and my church are most of my life."
+
+**o006 · ordinary → The Devout (85%)**
+> You are a 23-year-old man from Turkey, working as a unemployed, with primary school, living in a small town. You are moderately religious and not interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+
+- best: It says I'm religious, which is true, and that my faith matters to how I live.
+- worst: Calling me 'The Devout' and making my whole outlook about politics feels like too much, since I'm not really into politics and I've never read anyone like Augustine or Aquinas.
+- "I pray and go to the mosque on Fridays, but I'm not some devoted person who thinks about the country all day. The test made it sound like my religion is the center of my politics, and I don't really think that way. I don't know those old writers, so I can't say I agree with them."
 
 **o010 · ordinary → The Devout (76%)**
 > You are a 75-year-old man from Nigeria, working as a factory worker, with vocational training, living in a rural area. You are culturally religious but not practicing and somewhat interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: Saying that religion and family come before the state matches how I was raised, and the tradition score is about right.
-- worst: Quoting Augustine and Aquinas makes it sound like my faith comes from European philosophers, when for me it comes from my church, my parents and the people in my village.
-- "The result gets my faith and my respect for what has lasted right, though I am not a churchgoer every Sunday like the description suggests. I don't think much about wars or soldiers one way or the other, so the militarist score seems too high. I would share it with my brothers and the men at the factory, since they would laugh at the Latin-sounding names."
+- best: The question of whose religion should shape the law in a country with many faiths is the one that really matters to me, and the result names it.
+- worst: Calling me 'The Devout' is wrong, since I believe in God and respect my elders, but I have not been to church or mosque in years.
+- "I was raised to respect what has lasted, and I still think family and faith hold a country together. But I do not pray every week, and Augustine and Aquinas are not men I have read, so the label 'Devout' feels too much. The Rooted fits me better."
 
 **o009 · ordinary → The Communitarian (89%)**
 > You are a 77-year-old woman from Bangladesh, working as a nurse, with vocational training, living in a city. You are moderately religious and not interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: It says that people are shaped by the families and neighbourhoods they belong to, which is true of my life.
-- worst: The quotes are from a Chinese sage and an English politician I have never read, and they make it sound like I think about these things more than I do.
-- "I did not know what most of those questions were getting at, but the idea that I owe something to my family, my church and my neighbours is right. I am not sure about the government part, because I think local people and clinics know better than people far away in the capital. I would not share it, since my daughter would only laugh at me for taking a quiz."
+- best: It says family and the neighbourhood matter, and that is true for me.
+- worst: I have never heard of these old thinkers, and the 'little platoon' line sounds like something from a book I would never read.
+- "I do care about my family and my neighbours, and I go to my prayers, but I don't think about politics much. I have worked in hospitals long enough to respect the people in charge, so 'centre' on authority is not quite right, but the rest sounds like me more or less."
+
+**o008 · ordinary → The Egalitarian (89%)**
+> You are a 24-year-old woman from Ethiopia, working as a banker, with primary school, living in a city. You are not religious and somewhat interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
+
+- best: The idea that healthcare and education should be rights, not products, is something I feel strongly about after seeing how many families in my city cannot afford either.
+- worst: Calling me a 'World' person doesn't fit, because I care about Ethiopia first and I don't see myself as a citizen of the world.
+- "The test got my feelings about healthcare and fairness mostly right, but I work in a bank and I know markets are not just a bad thing, so 'Egalitarian' feels a bit too idealistic. Rawls and Roosevelt are people from Europe and America, and I don't really know them or feel close to their world. I might mention the result to my colleagues, but I wouldn't post it online."
 
 **o011 · ordinary → The Technocrat (80%)**
 > You are a 32-year-old woman from Ukraine, working as a banker, with secondary school, living in a small town. You are culturally religious but not practicing and not interested in politics. You are an ordinary person, not a textbook ideologue: your views are the realistic, sometimes inconsistent mix typical of someone with your background, country, and life experience.
 
-- best: The militarist score fits me well, since after everything that has happened here I think the country has to be able to defend itself.
-- worst: Calling me a 'Technocrat' who follows the evidence makes me sound far more analytical and detached than I am, and Keynes and Adam Smith are not people I'd ever have heard of before this.
-- "I work in a bank in a small town, so I see how the big decisions from Kyiv and Brussels actually land on people, and I don't think 'the experts know best' is my instinct at all. I trust people I know, my family and my parish and the neighbours, more than any state office, so the 'central' score seems off to me. It's an OK result, but I'd rather have been called someone who cares about community."
+- best: The Economy and Religion readings match how I actually think about money and faith, since I work in banking and go to church only for the big holidays.
+- worst: The tagline 'open the borders' and the trust in experts feel naive to me after everything this country has been through, and I trust institutions only so far.
+- "I'm not really a politics person, so this felt like it was measuring things I don't think about much. Reading 'open the borders' is strange when my family is scattered and we're still living with the war, so the type doesn't feel like me. The Communitarian fits better, since my life is about family and my town."

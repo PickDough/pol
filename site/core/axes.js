@@ -7,7 +7,7 @@ export const AXES = [
   { key: "global", name: "Global", neg: "Nation", pos: "World" },
   { key: "ecology", name: "Ecology", neg: "Growth", pos: "Ecology" },
   { key: "religion", name: "Religion", neg: "Religious", pos: "Secular" },
-  { key: "military", name: "Military", neg: "Militarist", pos: "Pacifist" },
+  { key: "military", name: "Military", neg: "Hawk", pos: "Dove" },
   { key: "structure", name: "Structure", neg: "Central", pos: "Local" },
 ]         ;
 

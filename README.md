@@ -29,7 +29,7 @@ node src/cli.ts fast --debug                              # show item ids + weig
 
 ## Axes
 Economy (Equality ↔ Markets) · Authority (Authority ↔ Liberty) · Culture (Tradition ↔ Progress) · Global (Nation ↔ World) ·
-Ecology (Growth ↔ Ecology) · Religion (Religious ↔ Secular) · Military (Militarist ↔ Pacifist) · Structure (Central ↔ Local)
+Ecology (Growth ↔ Ecology) · Religion (Religious ↔ Secular) · Military (Hawk ↔ Dove) · Structure (Central ↔ Local)
 
 ## Pipeline
 

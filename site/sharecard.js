@@ -71,14 +71,22 @@ export async function renderCard(data) {
     y += 28;
   }
   // traits
-  ctx.font = font(18);
+  // traits: shrink to fit left of the radar labels (long in Ukrainian)
+  const sep = " · ";
+  let tsize = 18;
+  const traitsWidth = () => {
+    ctx.font = font(tsize);
+    return data.traits.reduce((w, tr, i) => w + ctx.measureText(tr.text).width + (i ? ctx.measureText(sep).width : 0), 0);
+  };
+  while (tsize > 12 && traitsWidth() > 600) tsize--;
+  ctx.font = font(tsize);
   let x = L;
   y += 10;
   data.traits.forEach((tr, i) => {
     if (i) {
       ctx.fillStyle = c.dim;
-      ctx.fillText(" · ", x, y);
-      x += ctx.measureText(" · ").width;
+      ctx.fillText(sep, x, y);
+      x += ctx.measureText(sep).width;
     }
     ctx.fillStyle = tr.sign > 0 ? c.pos : c.neg;
     ctx.fillText(tr.text, x, y);
@@ -120,7 +128,10 @@ export async function renderCard(data) {
     ctx.arc(barX + (r.pct / 100) * barW, cy, 6, 0, Math.PI * 2);
     ctx.fill();
     ctx.fillStyle = c.accent;
-    ctx.font = font(15);
+    // shrink long labels (e.g. Ukrainian "Виразно: Децентралізація") so they stay clear of the radar labels
+    let size = 15;
+    ctx.font = font(size);
+    while (size > 10 && ctx.measureText(ax.lean).width > 150) ctx.font = font(--size);
     ctx.fillText(ax.lean, barX + barW + 16, cy + 5);
   });
 

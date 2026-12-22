@@ -3,6 +3,7 @@ import { AXES } from "./core/axes.js";
 import { MODES, Session, scoreAxes } from "./core/engine.js";
 import { phi } from "./core/linalg.js";
 import { radar, typeMap } from "./charts.js";
+import { renderCard } from "./sharecard.js";
 import { definingTraits, intensity, rankTypes, typeCentroids } from "./types.js";
 
 const BRAND = "/pol/";
@@ -142,6 +143,27 @@ const actions = {
     }
   },
   write: () => state.session && download(),
+  async png() {
+    const cur = state.view === "shared" ? state.shared : state.view === "result" ? state.session : null;
+    if (!cur) return;
+    say(t().pngWorking);
+    const blob = await shareCard(cur.post, cur.mode);
+    const file = new File([blob], `pol-${typeText(rankTypes(cur.post.theta, CENTROIDS)[0].id).name.replace(/\W+/g, "-").toLowerCase()}.png`, { type: "image/png" });
+    if (navigator.canShare?.({ files: [file] }) && matchMedia("(pointer: coarse)").matches) {
+      try {
+        await navigator.share({ files: [file], title: BRAND });
+        return say(t().pngShared);
+      } catch (e) {
+        if (e.name === "AbortError") return;
+      }
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = file.name;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    say(t().pngSaved);
+  },
   deeper() {
     const s = state.session;
     if (!s || s.mode === "deep") return;
@@ -175,7 +197,7 @@ function go(view) {
 const COMMANDS = {
   q: "home", quit: "home", home: "home", e: "home", last: "last", o: "last",
   fast: "fast", medium: "medium", deep: "deep",
-  w: "write", write: "write",
+  w: "write", write: "write", png: "png", p: "png",
   y: "yank", yank: "yank", share: "yank",
   u: "undo", undo: "undo",
   h: "help", help: "help",
@@ -205,6 +227,7 @@ const KEYMAP = [
   ["s", "skip", ["quiz"]],
   ["u", "undo", ["quiz"]],
   ["q", "quit", ["quiz", "result", "shared"]],
+  ["p", "png", ["result", "shared"]],
   ["y", "yank", ["result"]],
   ["w", "write", ["result"]],
   ["D", "deeper", ["result"]],
@@ -268,6 +291,7 @@ document.addEventListener("keydown", (e) => {
       return;
     }
     if (k === "q" || k === "n") return actions.home();
+    if (k === "p") return actions.png();
     if (v === "result") {
       if (k === "y") return actions.yank();
       if (k === "w") return actions.write();
@@ -485,8 +509,8 @@ function viewReport(post, mode, own) {
 
     <p class="row-keys">${
       own
-        ? `${key("y", t().k.yank, "yank")} ${key("w", t().k.write, "write")} ${mode !== "deep" ? key("D", t().k.deeper, "deeper") : ""} ${key("n", t().k.new, "home")}`
-        : key("n", t().takeTest, "home")
+        ? `${key("p", t().k.png, "png")} ${key("y", t().k.yank, "yank")} ${key("w", t().k.write, "write")} ${mode !== "deep" ? key("D", t().k.deeper, "deeper") : ""} ${key("n", t().k.new, "home")}`
+        : `${key("p", t().k.png, "png")} ${key("n", t().takeTest, "home")}`
     }</p>`;
 }
 
@@ -506,6 +530,32 @@ function mountCharts(post) {
 }
 
 const viewResult = () => viewReport(state.session.post, state.session.mode, true);
+
+function shareCard(post, mode) {
+  const ranked = rankTypes(post.theta, CENTROIDS);
+  const top = ranked[0];
+  const tt = typeText(top.id);
+  const results = scoreAxes(post);
+  const axesT = AXES.map((a) => t().axes[a.key]);
+  return renderCard({
+    brand: BRAND,
+    eyebrow: t().yourType,
+    typeName: tt.name,
+    tagline: tt.tagline,
+    traits: definingTraits(post.theta).map((x) => {
+      const ax = axesT[x.axis];
+      const pole = x.theta > 0 ? ax.pos : ax.neg;
+      return { text: Math.abs(x.theta) > 1.2 ? fmt(t().strongly, { pole }) : pole, sign: Math.sign(x.theta) };
+    }),
+    axes: axesT.map((ax, i) => ({ name: ax.name, lean: axisLean(i, post.theta[i]) })),
+    results,
+    theta: post.theta,
+    typeTheta: top.centroid,
+    axisPos: axesT.map((a) => a.pos),
+    footer: `${t().matchLabel} ${top.match}% · ${t().modes[mode].name}`,
+    url: (location.host + location.pathname).replace(/\/$/, "") + "/",
+  });
+}
 
 function shareHash(post, mode) {
   const enc = (xs) => xs.map((v) => Math.round(v * 100)).join(",");

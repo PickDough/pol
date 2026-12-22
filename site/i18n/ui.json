@@ -140,7 +140,8 @@
       "lang": "language",
       "cmd": "command",
       "help": "help",
-      "last": "open last result"
+      "last": "open last result",
+      "png": "share as image"
     },
     "session": "session",
     "matchLabel": "match",
@@ -149,12 +150,15 @@
     "modeLabel": "mode",
     "written": "written: answers saved",
     "cmdUnknown": "E492: Not an editor command: {cmd}",
-    "cmdHint": ":fast :medium :deep · :lang uk|en · :w save · :y copy link · :deeper · :q home",
+    "cmdHint": ":fast :medium :deep · :lang uk|en · :png image · :w save · :y copy link · :deeper · :q home",
     "helpTitle": "keymaps",
     "helpClose": "esc / ? / q to close",
     "global": "global",
     "commands": "commands",
-    "lastResult": "Finished {mode} test with {n} answers."
+    "lastResult": "Finished {mode} test with {n} answers.",
+    "pngWorking": "rendering image…",
+    "pngSaved": "written: image saved",
+    "pngShared": "shared"
   },
   "uk": {
     "htmlLang": "uk",
@@ -338,7 +342,8 @@
       "lang": "мова",
       "cmd": "команда",
       "help": "довідка",
-      "last": "відкрити останній результат"
+      "last": "відкрити останній результат",
+      "png": "поділитися зображенням"
     },
     "session": "сесія",
     "matchLabel": "збіг",
@@ -347,11 +352,14 @@
     "modeLabel": "режим",
     "written": "записано: відповіді збережено",
     "cmdUnknown": "E492: Невідома команда: {cmd}",
-    "cmdHint": ":fast :medium :deep · :lang uk|en · :w зберегти · :y копіювати посилання · :deeper · :q головна",
+    "cmdHint": ":fast :medium :deep · :lang uk|en · :png зображення · :w зберегти · :y копіювати посилання · :deeper · :q головна",
     "helpTitle": "клавіші",
     "helpClose": "esc / ? / q — закрити",
     "global": "загальні",
     "commands": "команди",
-    "lastResult": "Завершений тест ({mode}), відповідей: {n}."
+    "lastResult": "Завершений тест ({mode}), відповідей: {n}.",
+    "pngWorking": "створюю зображення…",
+    "pngSaved": "записано: зображення збережено",
+    "pngShared": "надіслано"
   }
 }
